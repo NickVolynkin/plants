@@ -49,3 +49,17 @@ html_theme_options = {
 # -- Options for the todo extension ------------------------------------------
 
 todo_include_todos = True
+
+# -- Public site ---------------------------------------------------------------
+
+html_use_index = False
+html_sidebars = {'**': ['sidebar/brand.html', 'sidebar/scroll-start.html',
+                        'sidebar/navigation.html', 'sidebar/scroll-end.html']}
+
+
+def no_search(app):
+    app.builder.search = False  # Sphinx then writes no search page or index
+
+
+def setup(app):
+    app.connect('builder-inited', no_search)

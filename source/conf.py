@@ -54,6 +54,7 @@ todo_include_todos = True
 
 project = html_title = "Nick's Plants"
 html_use_index = False
+html_extra_path = ['_extra']  # served at the site root, e.g. the Search Console file
 html_sidebars = {'**': ['sidebar/brand.html', 'sidebar/scroll-start.html',
                         'sidebar/navigation.html', 'sidebar/scroll-end.html']}
 

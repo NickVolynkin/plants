@@ -1,0 +1,6 @@
+sphinx>=9.1
+furo>=2025.12.19
+sphinx-copybutton>=0.5.2
+sphinx-design>=0.6
+sphinx-lightbox>=0.6
+sphinx-autobuild>=2024.10.3

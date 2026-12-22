@@ -1,0 +1,4 @@
+/* Tables start at the left edge of the text instead of being centred. */
+table.docutils.align-default {
+  margin-left: 0;
+}

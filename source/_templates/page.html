@@ -1,0 +1,41 @@
+{#- Furo's page template, with breadcrumbs above the content.
+
+    "parents" is Sphinx's list of the page's ancestors in the toctree, e.g.
+    Plants > Hoya > Hoya heuschkeliana on a specimen page. Each crumb drops
+    the words it repeats from the crumb before it, so the trail reads
+    Plants > Hoya > heuschkeliana > variegata P110. The home page is not in
+    the trail, and the home page itself has no breadcrumbs. -#}
+{% extends "!page.html" %}
+
+{#- The words of "text" that follow the words it shares with "previous". -#}
+{% macro shorten(text, previous) -%}
+  {%- set words = text.split(" ") -%}
+  {%- set before = previous.split(" ") -%}
+  {%- set ns = namespace(n=0, same=true) -%}
+  {%- for word in words -%}
+    {%- if ns.same and loop.index0 < before|length and before[loop.index0] == word -%}
+      {%- set ns.n = ns.n + 1 -%}
+    {%- else -%}
+      {%- set ns.same = false -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {{- (words[ns.n:] if ns.n < words|length else words)|join(" ") -}}
+{%- endmacro %}
+
+{% block content %}
+{%- if pagename != root_doc %}
+{%- set crumbs = [] %}
+{%- for parent in parents %}{% set _ = crumbs.append((parent.link, parent.title|striptags)) %}{% endfor %}
+<nav class="breadcrumbs" aria-label="Breadcrumbs">
+  <ol>
+    {%- set ns = namespace(previous="") %}
+    {%- for link, text in crumbs %}
+    <li><a href="{{ link|e }}">{{ shorten(text, ns.previous)|e }}</a></li>
+    {%- set ns.previous = text %}
+    {%- endfor %}
+    <li aria-current="page">{{ shorten(title|striptags, ns.previous)|e }}</li>
+  </ol>
+</nav>
+{%- endif %}
+{{ super() }}
+{% endblock content %}

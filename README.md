@@ -15,5 +15,5 @@ To build it locally:
 ```sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-make livehtml    # http://127.0.0.1:8000
+make livehtml    # http://127.0.0.1:9000
 ```

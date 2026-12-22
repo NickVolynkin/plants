@@ -52,6 +52,7 @@ todo_include_todos = True
 
 # -- Public site ---------------------------------------------------------------
 
+project = html_title = "Nick's Plants"
 html_use_index = False
 html_sidebars = {'**': ['sidebar/brand.html', 'sidebar/scroll-start.html',
                         'sidebar/navigation.html', 'sidebar/scroll-end.html']}

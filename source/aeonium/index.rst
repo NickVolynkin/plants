@@ -12,7 +12,7 @@ Aeonium
    :gutter: 2
 
    .. grid-item-card:: Aeonium sp. P075
-      :img-top: /_static/photos/p075/p075-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p075/p075-2026-12-24-1-thumb.webp
       :img-alt: Aeonium sp. P075
       :link: p075
       :link-type: doc

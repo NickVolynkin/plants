@@ -23,16 +23,11 @@ Observations
 Photos
 ------
 
-.. figure:: /_static/photos/p083/p083-2026-12-15-2.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Alocasia micholitziana 'Frydek' variegata P083, 15 December 2026
+.. container:: photo-grid
 
-   15 December 2026. An unfolded leaf, used for identification.
+   .. figure:: /_static/photos/p083/p083-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Alocasia micholitziana 'Frydek' variegata P083, 15 December 2026
 
-.. figure:: /_static/photos/p083/p083-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Alocasia micholitziana 'Frydek' variegata P083, 15 December 2026
-
-   15 December 2026
+      15 December 2026

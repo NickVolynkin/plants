@@ -18,16 +18,22 @@ Dischidia sp. P109
 Photos
 ------
 
-.. figure:: /_static/photos/p109/p109-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Dischidia sp. P109, 16 December 2026
+.. container:: photo-grid
 
-   16 December 2026. Close-up of the trailing stems and round leaves.
+   .. figure:: /_static/photos/p109/p109-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Dischidia sp. P109, 16 December 2026
 
-.. figure:: /_static/photos/p107/p107-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Dischidia sp. P109, 16 December 2026
+      16 December 2026
 
-   16 December 2026. :ref:`p107` is the shoot with the long stem, :ref:`p108` the one with greener leaves; :ref:`p109` trails at the right and bottom.
+      Close-up of the trailing stems and round leaves.
+
+   .. figure:: /_static/photos/p107/p107-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Dischidia sp. P109, 16 December 2026
+
+      16 December 2026
+
+      :ref:`p107` is the shoot with the long stem, :ref:`p108` the one with greener leaves; :ref:`p109` trails at the right and bottom.

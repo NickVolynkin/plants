@@ -7,6 +7,7 @@ Graptopetalum paraguayense
    :hidden:
 
    p055
+   p155
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -15,5 +16,12 @@ Graptopetalum paraguayense
       :img-top: /_static/photos/p055/p055-2026-12-22-1-thumb.webp
       :img-alt: Graptopetalum cf. paraguayense P055
       :link: p055
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Graptopetalum cf. paraguayense P155
+      :img-top: /_static/photos/p155/p155-2026-12-24-1-thumb.webp
+      :img-alt: Graptopetalum cf. paraguayense P155
+      :link: p155
       :link-type: doc
       :text-align: center

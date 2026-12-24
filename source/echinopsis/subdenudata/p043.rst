@@ -15,26 +15,21 @@ Echinopsis subdenudata cristata P043
 :Name: *Echinopsis subdenudata cristata*
 :Growth form: Cristate
 :Accession: 2026-A039
-:Potting mix: Phoenix 1
+:Potting mix: Phoenix 1 (B001)
 
 Observations
 ------------
 
-* Potted in Phoenix 1 in late November or early December 2026, with a top dressing of scoria.
+* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of scoria.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p043/p043-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echinopsis subdenudata cristata P043, 22 December 2026
+.. container:: photo-grid
 
-   22 December 2026
+   .. figure:: /_static/photos/p043/p043-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echinopsis subdenudata cristata P043, 15 December 2026
 
-.. figure:: /_static/photos/p043/p043-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echinopsis subdenudata cristata P043, 15 December 2026
-
-   15 December 2026
+      15 December 2026

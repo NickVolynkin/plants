@@ -27,13 +27,3 @@ Propagated plants
       :link: p067
       :link-type: ref
       :text-align: center
-
-Photos
-------
-
-.. figure:: /_static/photos/p066/p066-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. setosa P066, 15 December 2026
-
-   15 December 2026

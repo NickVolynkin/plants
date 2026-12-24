@@ -14,40 +14,46 @@ Echeveria 'Black Prince' P025
 
 :Name: *Echeveria* 'Black Prince'
 :Accession: 2026-A022
-:Potting mix: Phoenix 1
+:Potting mix: Phoenix 1 (B001)
 
 Observations
 ------------
 
-* Potted in Phoenix 1 in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p025/p025-2026-12-20-2.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria 'Black Prince' P025, 20 December 2026
+.. container:: photo-grid
 
-   20 December 2026. After a few days outdoors.
+   .. figure:: /_static/photos/p025/p025-2026-12-20-2.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 20 December 2026
 
-.. figure:: /_static/photos/p025/p025-2026-12-20-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria 'Black Prince' P025, 20 December 2026
+      20 December 2026
 
-   20 December 2026. After a few days outdoors.
+      After a few days outdoors.
 
-.. figure:: /_static/photos/p025/p025-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria 'Black Prince' P025, 15 December 2026
+   .. figure:: /_static/photos/p025/p025-2026-12-20-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 20 December 2026
 
-   15 December 2026
+      20 December 2026
 
-.. figure:: /_static/photos/p025/p025-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria 'Black Prince' P025, 9 December 2026
+      After a few days outdoors.
 
-   9 December 2026
+   .. figure:: /_static/photos/p025/p025-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 15 December 2026
+
+      15 December 2026
+
+   .. figure:: /_static/photos/p025/p025-2026-12-09-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 9 December 2026
+
+      9 December 2026

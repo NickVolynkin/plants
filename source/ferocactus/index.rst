@@ -20,7 +20,7 @@ Ferocactus
       :text-align: center
 
    .. grid-item-card:: Ferocactus histrix
-      :img-top: /_static/photos/p089/p089-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p089/p089-2026-12-24-1-thumb.webp
       :img-alt: Ferocactus histrix
       :link: histrix/index
       :link-type: doc

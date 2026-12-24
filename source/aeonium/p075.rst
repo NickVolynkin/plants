@@ -5,12 +5,12 @@
 Aeonium sp. P075
 ================
 
-.. figure:: /_static/photos/p075/p075-2026-12-15-1.webp
+.. figure:: /_static/photos/p075/p075-2026-12-24-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Aeonium sp. P075, 15 December 2026
+   :alt: Aeonium sp. P075, 24 December 2026
 
-   15 December 2026
+   24 December 2026
 
 :Name: *Aeonium* sp.
 :Accession: 2026-A066
@@ -18,9 +18,11 @@ Aeonium sp. P075
 Photos
 ------
 
-.. figure:: /_static/photos/p075/p075-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Aeonium sp. P075, 15 December 2026
+.. container:: photo-grid
 
-   15 December 2026
+   .. figure:: /_static/photos/p075/p075-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Aeonium sp. P075, 15 December 2026
+
+      15 December 2026

@@ -2,3 +2,19 @@
 table.docutils.align-default {
   margin-left: 0;
 }
+
+/* A batch's composition, as a diff against its recipe: the row actually used
+   in green, the recipe's row it replaces in red. The generator starts such
+   rows with a + or − marker (roles diff-add and diff-del). */
+table.docutils tr:has(.diff-add) > td {
+  background-color: rgba(46, 160, 67, 0.15);  /* readable in light and dark mode */
+}
+table.docutils tr:has(.diff-del) > td {
+  background-color: rgba(248, 81, 73, 0.15);
+}
+.diff-add, .diff-del {
+  font-family: var(--font-stack--monospace, monospace);
+  font-weight: bold;
+}
+.diff-add { color: #2da44e; }
+.diff-del { color: #e5534b; }

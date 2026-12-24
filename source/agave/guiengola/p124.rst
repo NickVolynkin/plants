@@ -14,26 +14,21 @@ Agave cf. guiengola 'Crème Brûlée' P124
 
 :Name: *Agave* cf. *guiengola* 'Crème Brûlée'
 :Accession: 2026-A105
-:Potting mix: Spark 3
+:Potting mix: Spark 3 (B004)
 
 Observations
 ------------
 
-* Repotted into Spark 3 on 21 December 2026.
+* Repotted into Spark 3 (B004) on 21 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p124/p124-2026-12-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave cf. guiengola 'Crème Brûlée' P124, 21 December 2026
+.. container:: photo-grid
 
-   21 December 2026
+   .. figure:: /_static/photos/p124/p124-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave cf. guiengola 'Crème Brûlée' P124, 16 December 2026
 
-.. figure:: /_static/photos/p124/p124-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave cf. guiengola 'Crème Brûlée' P124, 16 December 2026
-
-   16 December 2026
+      16 December 2026

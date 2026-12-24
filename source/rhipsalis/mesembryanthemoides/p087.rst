@@ -14,13 +14,3 @@ Rhipsalis mesembryanthemoides P087
 
 :Name: *Rhipsalis mesembryanthemoides*
 :Accession: 2026-A077
-
-Photos
-------
-
-.. figure:: /_static/photos/p087/p087-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Rhipsalis mesembryanthemoides P087, 15 December 2026
-
-   15 December 2026

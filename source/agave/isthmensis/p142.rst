@@ -15,19 +15,9 @@ Agave isthmensis 'Ohi Raijin Shiro Nakafu' P142
 :Name: *Agave isthmensis* 'Ohi Raijin Shiro Nakafu'
 :Accession: 2026-A109, propagated in the collection (offset)
 :Parent: :ref:`p038`
-:Potting mix: Spark 3
+:Potting mix: Spark 3 (B004)
 
 Observations
 ------------
 
-* Potted in Spark 3 on 21 December 2026.
-
-Photos
-------
-
-.. figure:: /_static/photos/p142/p142-2026-12-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P142, 21 December 2026
-
-   21 December 2026
+* Potted in Spark 3 (B004) on 21 December 2026.

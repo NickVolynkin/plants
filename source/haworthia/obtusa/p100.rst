@@ -14,27 +14,22 @@ Haworthia cf. obtusa 'Black Star' P100
 
 :Name: *Haworthia* cf. *obtusa* 'Black Star'
 :Accession: 2026-A085
-:Potting mix: Spark 3
+:Potting mix: Spark 3 (B004)
 
 Observations
 ------------
 
 * Dehydrated when purchased in December 2026; needs recovery.
-* Repotted into Spark 3 on 21 December 2026.
+* Repotted into Spark 3 (B004) on 21 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p100/p100-2026-12-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Haworthia cf. obtusa 'Black Star' P100, 21 December 2026
+.. container:: photo-grid
 
-   21 December 2026
+   .. figure:: /_static/photos/p100/p100-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Haworthia cf. obtusa 'Black Star' P100, 15 December 2026
 
-.. figure:: /_static/photos/p100/p100-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Haworthia cf. obtusa 'Black Star' P100, 15 December 2026
-
-   15 December 2026
+      15 December 2026

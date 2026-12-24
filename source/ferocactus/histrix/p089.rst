@@ -5,22 +5,30 @@
 Ferocactus histrix P089
 =======================
 
-.. figure:: /_static/photos/p089/p089-2026-12-15-1.webp
+.. figure:: /_static/photos/p089/p089-2026-12-24-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Ferocactus histrix P089, 15 December 2026
+   :alt: Ferocactus histrix P089, 24 December 2026
 
-   15 December 2026
+   24 December 2026
 
 :Name: *Ferocactus histrix*
 :Accession: 2026-A079
+:Potting mix: Hephaestus 3R (B006)
+
+Observations
+------------
+
+* Repotted into Hephaestus 3R (B006) on 24 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p089/p089-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Ferocactus histrix P089, 15 December 2026
+.. container:: photo-grid
 
-   15 December 2026
+   .. figure:: /_static/photos/p089/p089-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Ferocactus histrix P089, 15 December 2026
+
+      15 December 2026

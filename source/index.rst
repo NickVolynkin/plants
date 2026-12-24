@@ -30,6 +30,7 @@ Plants
    faucaria/index
    ferocactus/index
    gasteria/index
+   gonialoe/index
    graptopetalum/index
    haworthia/index
    haworthiopsis/index
@@ -77,7 +78,7 @@ Plants
       :text-align: center
 
    .. grid-item-card:: Aeonium
-      :img-top: /_static/photos/p075/p075-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p075/p075-2026-12-24-1-thumb.webp
       :img-alt: Aeonium
       :link: aeonium/index
       :link-type: doc
@@ -147,7 +148,7 @@ Plants
       :text-align: center
 
    .. grid-item-card:: Crassula
-      :img-top: /_static/photos/p086/p086-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p086/p086-2026-12-24-1-thumb.webp
       :img-alt: Crassula
       :link: crassula/index
       :link-type: doc
@@ -223,6 +224,13 @@ Plants
       :link-type: doc
       :text-align: center
 
+   .. grid-item-card:: Gonialoe
+      :img-top: /_static/photos/p143/p143-2026-12-24-2-thumb.webp
+      :img-alt: Gonialoe
+      :link: gonialoe/index
+      :link-type: doc
+      :text-align: center
+
    .. grid-item-card:: Graptopetalum
       :img-top: /_static/photos/p055/p055-2026-12-22-1-thumb.webp
       :img-alt: Graptopetalum
@@ -266,7 +274,7 @@ Plants
       :text-align: center
 
    .. grid-item-card:: Mammillaria
-      :img-top: /_static/photos/p085/p085-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p085/p085-2026-12-24-1-thumb.webp
       :img-alt: Mammillaria
       :link: mammillaria/index
       :link-type: doc

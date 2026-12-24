@@ -18,16 +18,20 @@ Hoya 'Elvis' P104
 Photos
 ------
 
-.. figure:: /_static/photos/p104/p104-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Hoya 'Elvis' P104, 16 December 2026
+.. container:: photo-grid
 
-   16 December 2026. Planted out from water into the bark and perlite mix, with :ref:`p109` trailing around it.
+   .. figure:: /_static/photos/p104/p104-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Hoya 'Elvis' P104, 16 December 2026
 
-.. figure:: /_static/photos/p104/p104-2026-10-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Hoya 'Elvis' P104, 21 October 2026
+      16 December 2026
 
-   21 October 2026
+      Planted out from water into the bark and perlite mix, with :ref:`p109` trailing around it.
+
+   .. figure:: /_static/photos/p104/p104-2026-10-21-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Hoya 'Elvis' P104, 21 October 2026
+
+      21 October 2026

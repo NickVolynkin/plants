@@ -14,33 +14,28 @@ Echeveria sp. P027
 
 :Name: *Echeveria* sp.
 :Accession: 2026-A024
-:Potting mix: Phoenix 1
+:Potting mix: Phoenix 1 (B001)
 
 Observations
 ------------
 
-* Potted in Phoenix 1 in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p027/p027-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria sp. P027, 22 December 2026
+.. container:: photo-grid
 
-   22 December 2026
+   .. figure:: /_static/photos/p027/p027-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria sp. P027, 15 December 2026
 
-.. figure:: /_static/photos/p027/p027-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria sp. P027, 15 December 2026
+      15 December 2026
 
-   15 December 2026
+   .. figure:: /_static/photos/p027/p027-2026-12-09-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria sp. P027, 9 December 2026
 
-.. figure:: /_static/photos/p027/p027-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria sp. P027, 9 December 2026
-
-   9 December 2026
+      9 December 2026

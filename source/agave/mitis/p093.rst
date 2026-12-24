@@ -14,27 +14,22 @@ Agave mitis 'Nova' P093
 
 :Name: *Agave mitis* 'Nova'
 :Accession: 2026-A081
-:Potting mix: Spark 3
+:Potting mix: Spark 3 (B004)
 
 Observations
 ------------
 
-* Repotted into Spark 3 on 21 December 2026.
+* Repotted into Spark 3 (B004) on 21 December 2026.
 * Leaves were already heavily chewed when received; not by the cat.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p093/p093-2026-12-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave mitis 'Nova' P093, 21 December 2026
+.. container:: photo-grid
 
-   21 December 2026
+   .. figure:: /_static/photos/p093/p093-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave mitis 'Nova' P093, 15 December 2026
 
-.. figure:: /_static/photos/p093/p093-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave mitis 'Nova' P093, 15 December 2026
-
-   15 December 2026
+      15 December 2026

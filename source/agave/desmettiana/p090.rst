@@ -14,34 +14,31 @@ Agave cf. desmettiana 'Joe Hoak' P090
 
 :Name: *Agave* cf. *desmettiana* 'Joe Hoak'
 :Accession: 2026-A080
-:Potting mix: Spark 3
+:Potting mix: Spark 3 (B004)
 
 Observations
 ------------
 
 * Rot at the leaf bases and small insects, probably soft scale (to be confirmed), found in December 2026.
-* Repotted into Spark 3 on 21 December 2026.
+* Repotted into Spark 3 (B004) on 21 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p090/p090-2026-12-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave cf. desmettiana 'Joe Hoak' P090, 21 December 2026
+.. container:: photo-grid
 
-   21 December 2026
+   .. figure:: /_static/photos/p090/p090-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave cf. desmettiana 'Joe Hoak' P090, 16 December 2026
 
-.. figure:: /_static/photos/p090/p090-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave cf. desmettiana 'Joe Hoak' P090, 16 December 2026
+      16 December 2026
 
-   16 December 2026. Rot at the leaf base, with small insects, probably young soft scale.
+      Rot at the leaf base, with small insects, probably young soft scale.
 
-.. figure:: /_static/photos/p090/p090-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave cf. desmettiana 'Joe Hoak' P090, 15 December 2026
+   .. figure:: /_static/photos/p090/p090-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave cf. desmettiana 'Joe Hoak' P090, 15 December 2026
 
-   15 December 2026
+      15 December 2026

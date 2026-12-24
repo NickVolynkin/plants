@@ -14,13 +14,3 @@ Hoya lacunosa 'Black Aurora' P111
 
 :Name: *Hoya lacunosa* 'Black Aurora'
 :Accession: 2026-A095
-
-Photos
-------
-
-.. figure:: /_static/photos/p111/p111-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Hoya lacunosa 'Black Aurora' P111, 16 December 2026
-
-   16 December 2026

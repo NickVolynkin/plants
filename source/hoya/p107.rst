@@ -14,13 +14,3 @@ Hoya sp. Loei Province P107
 
 :Name: *Hoya* sp. Loei Province
 :Accession: 2026-A092
-
-Photos
-------
-
-.. figure:: /_static/photos/p107/p107-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Hoya sp. Loei Province P107, 16 December 2026
-
-   16 December 2026. :ref:`p107` is the shoot with the long stem, :ref:`p108` the one with greener leaves; :ref:`p109` trails at the right and bottom.

@@ -14,26 +14,21 @@ Agave univittata P122
 
 :Name: *Agave univittata*
 :Accession: 2026-A103
-:Potting mix: Phoenix 3
+:Potting mix: Phoenix 3 (B005)
 
 Observations
 ------------
 
-* Repotted into Phoenix 3 on 21 December 2026.
+* Repotted into Phoenix 3 (B005) on 21 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p122/p122-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave univittata P122, 22 December 2026
+.. container:: photo-grid
 
-   22 December 2026
+   .. figure:: /_static/photos/p122/p122-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave univittata P122, 16 December 2026
 
-.. figure:: /_static/photos/p122/p122-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave univittata P122, 16 December 2026
-
-   16 December 2026
+      16 December 2026

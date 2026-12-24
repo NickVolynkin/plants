@@ -14,13 +14,3 @@ Hoya carnosa P102
 
 :Name: *Hoya carnosa*
 :Accession: 2026-A087
-
-Photos
-------
-
-.. figure:: /_static/photos/p102/p102-2026-10-21-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Hoya carnosa P102, 21 October 2026
-
-   21 October 2026

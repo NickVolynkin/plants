@@ -23,23 +23,22 @@ Observations
 Photos
 ------
 
-.. figure:: /_static/photos/p021/p021-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Carica papaya P021, 9 December 2026
+.. container:: photo-grid
 
-   9 December 2026
+   .. figure:: /_static/photos/p021/p021-2026-09-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Carica papaya P021, 15 September 2026
 
-.. figure:: /_static/photos/p021/p021-2026-09-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Carica papaya P021, 15 September 2026
+      15 September 2026
 
-   15 September 2026. The jumping spider (Salticidae) at a leaf joint.
+      The jumping spider (Salticidae) at a leaf joint.
 
-.. figure:: /_static/photos/p021/p021-2026-09-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Carica papaya P021, 9 September 2026
+   .. figure:: /_static/photos/p021/p021-2026-09-09-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Carica papaya P021, 9 September 2026
 
-   9 September 2026. A jumping spider sheltering in a curled young leaf of the crown.
+      9 September 2026
+
+      A jumping spider sheltering in a curled young leaf of the crown.

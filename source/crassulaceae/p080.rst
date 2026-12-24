@@ -14,19 +14,9 @@ Crassulaceae sp. P080
 
 :Name: Crassulaceae sp.
 :Accession: 2026-A071
-:Potting mix: Phoenix 2
+:Potting mix: Phoenix 2 (B002)
 
 Observations
 ------------
 
-* Potted in Phoenix 2 on 15 December 2026.
-
-Photos
-------
-
-.. figure:: /_static/photos/p080/p080-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Crassulaceae sp. P080, 15 December 2026
-
-   15 December 2026
+* Potted in Phoenix 2 (B002) on 15 December 2026.

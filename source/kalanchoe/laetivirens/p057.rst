@@ -14,13 +14,3 @@ Kalanchoe cf. ×laetivirens P057
 
 :Name: *Kalanchoe* cf. ×\ *laetivirens*
 :Accession: 2026-A053
-
-Photos
-------
-
-.. figure:: /_static/photos/p057/p057-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Kalanchoe cf. ×laetivirens P057, 15 December 2026
-
-   15 December 2026

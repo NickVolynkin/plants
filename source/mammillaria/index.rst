@@ -12,7 +12,7 @@ Mammillaria
    :gutter: 2
 
    .. grid-item-card:: Mammillaria matudae
-      :img-top: /_static/photos/p085/p085-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p085/p085-2026-12-24-1-thumb.webp
       :img-alt: Mammillaria matudae
       :link: matudae/index
       :link-type: doc

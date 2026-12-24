@@ -1,0 +1,36 @@
+/* The photos of a plant page: one row of small squares, scrolled sideways,
+   that open full size in the lightbox. Under each square only the date; the
+   photo's comment is the figure's legend, hidden here and shown by the
+   lightbox. */
+.photo-grid {
+  display: flex;
+  gap: 0.75rem;
+  margin: 1rem 0;
+  padding-bottom: 0.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+}
+
+.photo-grid figure.photo-thumb {
+  flex: 0 0 9rem;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.photo-grid figure.photo-thumb img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.25rem;
+}
+
+.photo-grid figure.photo-thumb figcaption {
+  margin: 0.25rem 0 0;
+  font-size: var(--font-size--small--2, 0.75rem);
+  text-align: center;
+}
+
+.photo-grid figure.photo-thumb figcaption .legend {
+  display: none;
+}

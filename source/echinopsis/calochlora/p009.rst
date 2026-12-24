@@ -14,13 +14,3 @@ Echinopsis cf. calochlora P009
 
 :Name: *Echinopsis* cf. *calochlora*
 :Accession: 2026-A007
-
-Photos
-------
-
-.. figure:: /_static/photos/p009/p009-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echinopsis cf. calochlora P009, 9 December 2026
-
-   9 December 2026

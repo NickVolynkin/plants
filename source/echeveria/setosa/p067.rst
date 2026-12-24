@@ -20,13 +20,3 @@ Observations
 ------------
 
 * Potted before 15 December 2026 in a small batch of mix contaminated with fibre; to be repotted.
-
-Photos
-------
-
-.. figure:: /_static/photos/p067/p067-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. setosa P067, 15 December 2026
-
-   15 December 2026

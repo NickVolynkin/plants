@@ -14,13 +14,3 @@ Dracaena fragrans P014
 
 :Name: *Dracaena fragrans*
 :Accession: 2026-A012
-
-Photos
-------
-
-.. figure:: /_static/photos/p014/p014-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Dracaena fragrans P014, 9 December 2026
-
-   9 December 2026

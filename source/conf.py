@@ -38,7 +38,7 @@ nitpicky = True
 html_theme = 'furo'
 html_title = 'Home & Garden Database'
 html_static_path = ['_static']
-html_css_files = ['breadcrumbs.css', 'tables.css']
+html_css_files = ['breadcrumbs.css', 'tables.css', 'photos.css']
 html_js_files = ['page-keys.js']
 html_theme_options = {
     # Off: plain arrows step through photos in the lightbox. Pages are

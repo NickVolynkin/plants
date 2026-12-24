@@ -8,6 +8,7 @@ Crassula perforata
 
    p023
    p069
+   p156
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -23,5 +24,12 @@ Crassula perforata
       :img-top: /_static/photos/p069/p069-2026-12-15-1-thumb.webp
       :img-alt: Crassula perforata P069
       :link: p069
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Crassula perforata variegata P156
+      :img-top: /_static/photos/p156/p156-2026-12-24-1-thumb.webp
+      :img-alt: Crassula perforata variegata P156
+      :link: p156
       :link-type: doc
       :text-align: center

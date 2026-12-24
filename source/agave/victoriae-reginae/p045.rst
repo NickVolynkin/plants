@@ -14,12 +14,26 @@ Agave victoriae-reginae P045
 
 :Name: *Agave victoriae-reginae*
 :Accession: 2026-A041
-:Potting mix: Phoenix 3
+:Potting mix: Phoenix 3 (B005)
 
 Observations
 ------------
 
-* Repotted into Phoenix 3 on 21 December 2026.
+* Repotted into Phoenix 3 (B005) on 21 December 2026.
+
+Photos
+------
+
+.. container:: photo-grid
+
+   .. figure:: /_static/photos/p045/p045-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave victoriae-reginae P045, 16 December 2026
+
+      16 December 2026
+
+      Out of the pot, with roots exposed and yellowing lower leaves.
 
 Propagated plants
 -----------------
@@ -61,20 +75,3 @@ Propagated plants
       :link: p134
       :link-type: ref
       :text-align: center
-
-Photos
-------
-
-.. figure:: /_static/photos/p045/p045-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave victoriae-reginae P045, 22 December 2026
-
-   22 December 2026
-
-.. figure:: /_static/photos/p045/p045-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave victoriae-reginae P045, 16 December 2026
-
-   16 December 2026. Out of the pot, with roots exposed and yellowing lower leaves.

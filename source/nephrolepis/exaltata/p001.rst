@@ -14,13 +14,3 @@ Nephrolepis exaltata P001
 
 :Name: *Nephrolepis exaltata*
 :Accession: 2024-A001
-
-Photos
-------
-
-.. figure:: /_static/photos/p001/p001-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Nephrolepis exaltata P001, 9 December 2026
-
-   9 December 2026

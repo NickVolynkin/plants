@@ -12,7 +12,7 @@ Ferocactus histrix
    :gutter: 2
 
    .. grid-item-card:: Ferocactus histrix P089
-      :img-top: /_static/photos/p089/p089-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p089/p089-2026-12-24-1-thumb.webp
       :img-alt: Ferocactus histrix P089
       :link: p089
       :link-type: doc

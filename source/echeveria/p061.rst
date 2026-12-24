@@ -14,33 +14,32 @@ Echeveria cf. 'Pollux' P061
 
 :Name: *Echeveria* cf. 'Pollux'
 :Accession: 2026-A057, propagated in the collection (leaf cutting)
-:Potting mix: Phoenix 2
+:Potting mix: Phoenix 2 (B002)
 
 Observations
 ------------
 
-* Potted in Phoenix 2 on 15 December 2026.
+* Potted in Phoenix 2 (B002) on 15 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p061/p061-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. 'Pollux' P061, 15 December 2026
+.. container:: photo-grid
 
-   15 December 2026
+   .. figure:: /_static/photos/p061/p061-2026-10-06-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria cf. 'Pollux' P061, 6 October 2026
 
-.. figure:: /_static/photos/p061/p061-2026-10-06-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. 'Pollux' P061, 6 October 2026
+      6 October 2026
 
-   6 October 2026. The mother plant, before it died. Not accessioned.
+      The mother plant, before it died. Not accessioned.
 
-.. figure:: /_static/photos/p024/p024-2026-10-03-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. 'Pollux' P061, 3 October 2026
+   .. figure:: /_static/photos/p024/p024-2026-10-03-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria cf. 'Pollux' P061, 3 October 2026
 
-   3 October 2026. :ref:`p024` in flower in the shared planter, with :ref:`p028`, :ref:`p029`, :ref:`p023` and the mother plant of :ref:`p061`.
+      3 October 2026
+
+      :ref:`p024` in flower in the shared planter, with :ref:`p028`, :ref:`p029`, :ref:`p023` and the mother plant of :ref:`p061`.

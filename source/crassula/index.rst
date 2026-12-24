@@ -30,7 +30,7 @@ Crassula
       :text-align: center
 
    .. grid-item-card:: Crassula perfoliata
-      :img-top: /_static/photos/p086/p086-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p086/p086-2026-12-24-1-thumb.webp
       :img-alt: Crassula perfoliata
       :link: perfoliata/index
       :link-type: doc

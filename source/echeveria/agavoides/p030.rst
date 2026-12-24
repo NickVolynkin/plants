@@ -14,26 +14,21 @@ Echeveria cf. agavoides P030
 
 :Name: *Echeveria* cf. *agavoides*
 :Accession: 2026-A027
-:Potting mix: Phoenix 2
+:Potting mix: Phoenix 2 (B002)
 
 Observations
 ------------
 
-* Potted in Phoenix 2 on 15 December 2026.
+* Potted in Phoenix 2 (B002) on 15 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p030/p030-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. agavoides P030, 22 December 2026
+.. container:: photo-grid
 
-   22 December 2026
+   .. figure:: /_static/photos/p030/p030-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria cf. agavoides P030, 15 December 2026
 
-.. figure:: /_static/photos/p030/p030-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Echeveria cf. agavoides P030, 15 December 2026
-
-   15 December 2026
+      15 December 2026

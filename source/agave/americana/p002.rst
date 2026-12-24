@@ -21,6 +21,63 @@ Observations
 * Rooted in water after collection, then potted in April 2025.
 * Repotted together with its offsets :ref:`p006` and :ref:`p007` in September 2026.
 
+Photos
+------
+
+.. container:: photo-grid
+
+   .. figure:: /_static/photos/p002/p002-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 16 December 2026
+
+      16 December 2026
+
+   .. figure:: /_static/photos/p002/p002-2026-09-22-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 22 September 2026
+
+      22 September 2026
+
+      Repotting :ref:`p002` together with its offsets :ref:`p006` and :ref:`p007`.
+
+   .. figure:: /_static/photos/p002/p002-2026-04-19-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 19 April 2026
+
+      19 April 2026
+
+      A year after potting.
+
+   .. figure:: /_static/photos/p002/p002-2025-04-03-3.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 3 April 2025
+
+      3 April 2025
+
+      A seed capsule of the same species, collected at a different location. It is not related to this plant.
+
+   .. figure:: /_static/photos/p002/p002-2025-04-03-2.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 3 April 2025
+
+      3 April 2025
+
+      Newly potted.
+
+   .. figure:: /_static/photos/p002/p002-2025-04-03-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave americana P002, 3 April 2025
+
+      3 April 2025
+
+      Taken out of the water, where it grew roots after collection.
+
 Propagated plants
 -----------------
 
@@ -40,48 +97,3 @@ Propagated plants
       :link: p007
       :link-type: ref
       :text-align: center
-
-Photos
-------
-
-.. figure:: /_static/photos/p002/p002-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 16 December 2026
-
-   16 December 2026
-
-.. figure:: /_static/photos/p002/p002-2026-09-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 22 September 2026
-
-   22 September 2026. Repotting :ref:`p002` together with its offsets :ref:`p006` and :ref:`p007`.
-
-.. figure:: /_static/photos/p002/p002-2026-04-19-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 19 April 2026
-
-   19 April 2026. A year after potting.
-
-.. figure:: /_static/photos/p002/p002-2025-04-03-3.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 3 April 2025
-
-   3 April 2025. A seed capsule of the same species, collected at a different location. It is not related to this plant.
-
-.. figure:: /_static/photos/p002/p002-2025-04-03-2.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 3 April 2025
-
-   3 April 2025. Newly potted.
-
-.. figure:: /_static/photos/p002/p002-2025-04-03-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave americana P002, 3 April 2025
-
-   3 April 2025. Taken out of the water, where it grew roots after collection.

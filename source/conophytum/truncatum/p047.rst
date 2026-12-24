@@ -19,13 +19,3 @@ Observations
 ------------
 
 * Potting mix not recorded; to be repotted (December 2026).
-
-Photos
-------
-
-.. figure:: /_static/photos/p047/p047-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Conophytum truncatum P047, 15 December 2026
-
-   15 December 2026

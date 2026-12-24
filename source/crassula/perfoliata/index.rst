@@ -12,7 +12,7 @@ Crassula perfoliata
    :gutter: 2
 
    .. grid-item-card:: Crassula perfoliata var. falcata P086
-      :img-top: /_static/photos/p086/p086-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p086/p086-2026-12-24-1-thumb.webp
       :img-alt: Crassula perfoliata var. falcata P086
       :link: p086
       :link-type: doc

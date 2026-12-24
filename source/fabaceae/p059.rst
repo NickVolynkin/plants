@@ -14,13 +14,3 @@ Fabaceae sp. P059
 
 :Name: Fabaceae sp.
 :Accession: 2026-A055
-
-Photos
-------
-
-.. figure:: /_static/photos/p059/p059-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Fabaceae sp. P059, 15 December 2026
-
-   15 December 2026

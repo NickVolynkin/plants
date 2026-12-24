@@ -14,13 +14,3 @@ Acanthocereus tetragonus 'Fairy Castle' P011
 
 :Name: *Acanthocereus tetragonus* 'Fairy Castle'
 :Accession: 2026-A009
-
-Photos
-------
-
-.. figure:: /_static/photos/p011/p011-2026-12-15-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Acanthocereus tetragonus 'Fairy Castle' P011, 15 December 2026
-
-   15 December 2026

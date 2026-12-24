@@ -14,34 +14,31 @@ Agave univittata 'Quadricolor' P123
 
 :Name: *Agave univittata* 'Quadricolor'
 :Accession: 2026-A104
-:Potting mix: Phoenix 3
+:Potting mix: Phoenix 3 (B005)
 
 Observations
 ------------
 
 * Possible pests at the leaf bases when bought in December 2026; to be checked.
-* Repotted into Phoenix 3 on 21 December 2026.
+* Repotted into Phoenix 3 (B005) on 21 December 2026.
 
 Photos
 ------
 
-.. figure:: /_static/photos/p123/p123-2026-12-22-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave univittata 'Quadricolor' P123, 22 December 2026
+.. container:: photo-grid
 
-   22 December 2026
+   .. figure:: /_static/photos/p123/p123-2026-12-16-2.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave univittata 'Quadricolor' P123, 16 December 2026
 
-.. figure:: /_static/photos/p123/p123-2026-12-16-2.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave univittata 'Quadricolor' P123, 16 December 2026
+      16 December 2026
 
-   16 December 2026. Leaf base, with white specks in the crevice that may be pests.
+      Leaf base, with white specks in the crevice that may be pests.
 
-.. figure:: /_static/photos/p123/p123-2026-12-16-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Agave univittata 'Quadricolor' P123, 16 December 2026
+   .. figure:: /_static/photos/p123/p123-2026-12-16-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave univittata 'Quadricolor' P123, 16 December 2026
 
-   16 December 2026
+      16 December 2026

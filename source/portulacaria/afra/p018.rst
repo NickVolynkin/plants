@@ -18,16 +18,13 @@ Portulacaria afra P018
 Photos
 ------
 
-.. figure:: /_static/photos/p018/p018-2026-12-09-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Portulacaria afra P018, 9 December 2026
+.. container:: photo-grid
 
-   9 December 2026
+   .. figure:: /_static/photos/p018/p018-2026-10-08-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Portulacaria afra P018, 8 October 2026
 
-.. figure:: /_static/photos/p018/p018-2026-10-08-1.webp
-   :width: 400px
-   :loading: lazy
-   :alt: Portulacaria afra P018, 8 October 2026
+      8 October 2026
 
-   8 October 2026. Two months earlier, for comparing growth.
+      Two months earlier, for comparing growth.

@@ -12,7 +12,7 @@ Aloe nobilis
    :gutter: 2
 
    .. grid-item-card:: Aloe cf. ×nobilis P095
-      :img-top: /_static/photos/p095/p095-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p095/p095-2026-12-24-1-thumb.webp
       :img-alt: Aloe cf. ×nobilis P095
       :link: p095
       :link-type: doc

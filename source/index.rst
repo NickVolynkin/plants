@@ -56,6 +56,292 @@ Plants
 .. grid:: 2 3 3 4
    :gutter: 2
 
+   .. grid-item-card:: Faucaria cf. tigrina P024
+      :img-top: /_static/photos/p024/p024-2026-12-22-1-thumb.webp
+      :img-alt: Faucaria cf. tigrina P024
+      :link: p024
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria 'Black Prince' P025
+      :img-top: /_static/photos/p025/p025-2026-12-20-2-thumb.webp
+      :img-alt: Echeveria 'Black Prince' P025
+      :link: p025
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Adromischus rupicola P026
+      :img-top: /_static/photos/p026/p026-2026-12-22-1-thumb.webp
+      :img-alt: Adromischus rupicola P026
+      :link: p026
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P027
+      :img-top: /_static/photos/p027/p027-2026-12-22-1-thumb.webp
+      :img-alt: Echeveria sp. P027
+      :link: p027
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave isthmensis 'Striata' P036
+      :img-top: /_static/photos/p036/p036-2026-12-22-1-thumb.webp
+      :img-alt: Agave isthmensis 'Striata' P036
+      :link: p036
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave isthmensis 'Striata' P037
+      :img-top: /_static/photos/p037/p037-2026-12-22-1-thumb.webp
+      :img-alt: Agave isthmensis 'Striata' P037
+      :link: p037
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
+      :img-top: /_static/photos/p038/p038-2026-12-22-1-thumb.webp
+      :img-alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
+      :link: p038
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave potatorum var. verschaffeltii 'Medio-picta' P039
+      :img-top: /_static/photos/p039/p039-2026-12-22-1-thumb.webp
+      :img-alt: Agave potatorum var. verschaffeltii 'Medio-picta' P039
+      :link: p039
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave marmorata 'Papilio Platanoides' P040
+      :img-top: /_static/photos/p040/p040-2026-12-15-1-thumb.webp
+      :img-alt: Agave marmorata 'Papilio Platanoides' P040
+      :link: p040
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echinopsis subdenudata cristata P043
+      :img-top: /_static/photos/p043/p043-2026-12-22-1-thumb.webp
+      :img-alt: Echinopsis subdenudata cristata P043
+      :link: p043
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Crassula ovata variegata P049
+      :img-top: /_static/photos/p049/p049-2026-12-15-1-thumb.webp
+      :img-alt: Crassula ovata variegata P049
+      :link: p049
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Crassula ovata variegata P050
+      :img-top: /_static/photos/p050/p050-2026-12-15-1-thumb.webp
+      :img-alt: Crassula ovata variegata P050
+      :link: p050
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Crassula perforata P023
+      :img-top: /_static/photos/p023/p023-2026-12-09-1-thumb.webp
+      :img-alt: Crassula perforata P023
+      :link: p023
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria cf. agavoides P030
+      :img-top: /_static/photos/p030/p030-2026-12-22-1-thumb.webp
+      :img-alt: Echeveria cf. agavoides P030
+      :link: p030
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria cf. agavoides P031
+      :img-top: /_static/photos/p031/p031-2026-12-22-1-thumb.webp
+      :img-alt: Echeveria cf. agavoides P031
+      :link: p031
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P033
+      :img-top: /_static/photos/p033/p033-2026-12-22-1-thumb.webp
+      :img-alt: Echeveria sp. P033
+      :link: p033
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave univittata 'Quadricolor' P123
+      :img-top: /_static/photos/p123/p123-2026-12-22-1-thumb.webp
+      :img-alt: Agave univittata 'Quadricolor' P123
+      :link: p123
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave univittata P122
+      :img-top: /_static/photos/p122/p122-2026-12-22-1-thumb.webp
+      :img-alt: Agave univittata P122
+      :link: p122
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave titanota 'Black Flame' P121
+      :img-top: /_static/photos/p121/p121-2026-12-22-1-thumb.webp
+      :img-alt: Agave titanota 'Black Flame' P121
+      :link: p121
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave victoriae-reginae P045
+      :img-top: /_static/photos/p045/p045-2026-12-22-1-thumb.webp
+      :img-alt: Agave victoriae-reginae P045
+      :link: p045
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave americana 'Marginata' P003
+      :img-top: /_static/photos/p003/p003-2026-12-16-1-thumb.webp
+      :img-alt: Agave americana 'Marginata' P003
+      :link: p003
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Ferocactus glaucescens P005
+      :img-top: /_static/photos/p005/p005-2026-12-15-1-thumb.webp
+      :img-alt: Ferocactus glaucescens P005
+      :link: p005
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Parodia cf. leninghausii P010
+      :img-top: /_static/photos/p010/p010-2026-12-15-1-thumb.webp
+      :img-alt: Parodia cf. leninghausii P010
+      :link: p010
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Aloe cf. maculata P017
+      :img-top: /_static/photos/p017/p017-2026-12-09-1-thumb.webp
+      :img-alt: Aloe cf. maculata P017
+      :link: p017
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Sedum sp. P034
+      :img-top: /_static/photos/p034/p034-2026-12-22-1-thumb.webp
+      :img-alt: Sedum sp. P034
+      :link: p034
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P035
+      :img-top: /_static/photos/p035/p035-2026-12-22-1-thumb.webp
+      :img-alt: Echeveria sp. P035
+      :link: p035
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Echinocereus rigidissimus subsp. rubispinus P041
+      :img-top: /_static/photos/p041/p041-2026-12-15-1-thumb.webp
+      :img-alt: Echinocereus rigidissimus subsp. rubispinus P041
+      :link: p041
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave 'Blue Glow' P044
+      :img-top: /_static/photos/p044/p044-2026-12-22-1-thumb.webp
+      :img-alt: Agave 'Blue Glow' P044
+      :link: p044
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Portulacaria afra variegata P046
+      :img-top: /_static/photos/p046/p046-2026-12-15-1-thumb.webp
+      :img-alt: Portulacaria afra variegata P046
+      :link: p046
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Conophytum truncatum P047
+      :img-top: /_static/photos/p047/p047-2026-12-15-1-thumb.webp
+      :img-alt: Conophytum truncatum P047
+      :link: p047
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Aloe cf. rauhii P051
+      :img-top: /_static/photos/p051/p051-2026-12-15-1-thumb.webp
+      :img-alt: Aloe cf. rauhii P051
+      :link: p051
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Tulista cf. pumila P052
+      :img-top: /_static/photos/p052/p052-2026-12-15-1-thumb.webp
+      :img-alt: Tulista cf. pumila P052
+      :link: p052
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Aeonium arboreum P075
+      :img-top: /_static/photos/p075/p075-2026-12-24-1-thumb.webp
+      :img-alt: Aeonium arboreum P075
+      :link: p075
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave potatorum var. verschaffeltii P079
+      :img-top: /_static/photos/p079/p079-2026-12-22-1-thumb.webp
+      :img-alt: Agave potatorum var. verschaffeltii P079
+      :link: p079
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Hoya australis 'Lisa' P084
+      :img-top: /_static/photos/p084/p084-2026-12-15-1-thumb.webp
+      :img-alt: Hoya australis 'Lisa' P084
+      :link: p084
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Mammillaria matudae P085
+      :img-top: /_static/photos/p085/p085-2026-12-24-1-thumb.webp
+      :img-alt: Mammillaria matudae P085
+      :link: p085
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Ferocactus histrix P089
+      :img-top: /_static/photos/p089/p089-2026-12-24-1-thumb.webp
+      :img-alt: Ferocactus histrix P089
+      :link: p089
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave cf. desmettiana 'Joe Hoak' P090
+      :img-top: /_static/photos/p090/p090-2026-12-21-1-thumb.webp
+      :img-alt: Agave cf. desmettiana 'Joe Hoak' P090
+      :link: p090
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave cf. macroacantha P096
+      :img-top: /_static/photos/p096/p096-2026-12-22-1-thumb.webp
+      :img-alt: Agave cf. macroacantha P096
+      :link: p096
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Aloe arborescens variegata P125
+      :img-top: /_static/photos/p125/p125-2026-12-21-1-thumb.webp
+      :img-alt: Aloe arborescens variegata P125
+      :link: p125
+      :link-type: ref
+      :text-align: center
+
+Genera
+------
+
+.. grid:: 2 3 3 4
+   :gutter: 2
+
    .. grid-item-card:: Acanthocereus
       :img-top: /_static/photos/p011/p011-2026-12-15-1-thumb.webp
       :img-alt: Acanthocereus
@@ -176,7 +462,7 @@ Plants
       :text-align: center
 
    .. grid-item-card:: Echeveria
-      :img-top: /_static/photos/p025/p025-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p025/p025-2026-12-20-2-thumb.webp
       :img-alt: Echeveria
       :link: echeveria/index
       :link-type: doc

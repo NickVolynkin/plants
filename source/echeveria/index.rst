@@ -32,7 +32,7 @@ Echeveria
       :text-align: center
 
    .. grid-item-card:: Echeveria 'Black Prince' P025
-      :img-top: /_static/photos/p025/p025-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p025/p025-2026-12-20-2-thumb.webp
       :img-alt: Echeveria 'Black Prince' P025
       :link: p025
       :link-type: doc

@@ -18,7 +18,8 @@ Alocasia ×amazonica 'Polly' P082
 Observations
 ------------
 
-* Spider mites found in December 2026, most likely spread from :ref:`p083`. No pests seen in October 2026.
+* Spider mites found in December 2026. No pests were noticed in October 2026.
+* The raised part of the leaf blade with spider mite damage, photographed on 16 December 2026, already shows in the photo of 31 October 2026.
 
 Photos
 ------
@@ -57,7 +58,7 @@ Photos
 
       31 October 2026
 
-      On the shelf with other plants. No pests.
+      On the shelf with other plants.
 
    .. figure:: /_static/photos/p082/p082-2026-10-27-1.webp
       :loading: lazy

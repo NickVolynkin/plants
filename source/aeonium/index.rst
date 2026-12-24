@@ -6,14 +6,14 @@ Aeonium
 .. toctree::
    :hidden:
 
-   p075
+   arboreum/index
 
 .. grid:: 2 3 3 4
    :gutter: 2
 
-   .. grid-item-card:: Aeonium sp. P075
-      :img-top: /_static/photos/p075/p075-2026-12-24-1-thumb.webp
-      :img-alt: Aeonium sp. P075
-      :link: p075
+   .. grid-item-card:: Aeonium arboreum
+      :img-top: /_static/placeholder.svg
+      :img-alt: Aeonium arboreum
+      :link: arboreum/index
       :link-type: doc
       :text-align: center

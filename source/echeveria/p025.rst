@@ -5,12 +5,12 @@
 Echeveria 'Black Prince' P025
 =============================
 
-.. figure:: /_static/photos/p025/p025-2026-12-15-1.webp
+.. figure:: /_static/photos/p025/p025-2026-12-20-2.webp
    :width: 400px
    :loading: lazy
-   :alt: Echeveria 'Black Prince' P025, 15 December 2026
+   :alt: Echeveria 'Black Prince' P025, 20 December 2026
 
-   15 December 2026
+   20 December 2026. After a few days outdoors.
 
 :Name: *Echeveria* 'Black Prince'
 :Accession: 2026-A022
@@ -25,15 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p025/p025-2026-12-20-2.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Echeveria 'Black Prince' P025, 20 December 2026
-
-      20 December 2026
-
-      After a few days outdoors.
 
    .. figure:: /_static/photos/p025/p025-2026-12-20-1.webp
       :loading: lazy

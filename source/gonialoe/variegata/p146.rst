@@ -41,6 +41,15 @@ Photos
 
       23 December 2026
 
+   .. figure:: /_static/photos/p146/p146-2026-12-18-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Gonialoe variegata P146, 18 December 2026
+
+      18 December 2026
+
+      Before repotting, with its offsets still in the pot.
+
 Propagated plants
 -----------------
 

@@ -2,17 +2,17 @@
 
 .. _p075:
 
-Aeonium sp. P075
-================
+Aeonium arboreum P075
+=====================
 
 .. figure:: /_static/photos/p075/p075-2026-12-24-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Aeonium sp. P075, 24 December 2026
+   :alt: Aeonium arboreum P075, 24 December 2026
 
    24 December 2026
 
-:Name: *Aeonium* sp.
+:Name: *Aeonium arboreum*
 :Accession: 2026-A066
 
 Photos
@@ -23,6 +23,6 @@ Photos
    .. figure:: /_static/photos/p075/p075-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb
-      :alt: Aeonium sp. P075, 15 December 2026
+      :alt: Aeonium arboreum P075, 15 December 2026
 
       15 December 2026

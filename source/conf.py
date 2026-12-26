@@ -38,12 +38,17 @@ nitpicky = True
 html_theme = 'furo'
 html_title = 'Home & Garden Database'
 html_static_path = ['_static']
-html_css_files = ['breadcrumbs.css', 'tables.css', 'photos.css']
+html_css_files = ['breadcrumbs.css', 'tables.css', 'photos.css', 'brand.css']
+html_favicon = '_static/logo-dark.webp'
 html_js_files = ['page-keys.js']
 html_theme_options = {
     # Off: plain arrows step through photos in the lightbox. Pages are
     # navigated with Cmd+arrows instead, by _static/page-keys.js.
     'navigation_with_keys': False,
+    # The logo follows the theme: Agave potatorum 'Medio-picta' P039 in the light
+    # theme, Echeveria 'Black Prince' P025 with a ladybird in the dark one.
+    'light_logo': 'logo-light.webp',
+    'dark_logo': 'logo-dark.webp',
 }
 
 # -- Options for the todo extension ------------------------------------------

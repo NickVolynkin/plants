@@ -1,0 +1,5 @@
+/* The logo beside the site name in the sidebar, not above it. */
+.sidebar-brand { flex-direction: row; align-items: center; gap: 0.75rem; }
+.sidebar-logo-container { margin: 0; flex: 0 0 auto; }
+.sidebar-logo { width: 3.5rem; height: 3.5rem; max-width: none; }
+.sidebar-brand-text { text-align: left; }

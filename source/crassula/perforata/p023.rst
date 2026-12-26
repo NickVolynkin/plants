@@ -19,7 +19,7 @@ Crassula perforata P023
 Observations
 ------------
 
-* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) on 3 December 2026, with a top dressing of rounded pebbles.
 
 Photos
 ------
@@ -39,6 +39,24 @@ Photos
       :alt: Crassula perforata P023, 9 December 2026
 
       9 December 2026
+
+   .. figure:: /_static/photos/p023/p023-2026-12-04-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassula perforata P023, 4 December 2026
+
+      4 December 2026
+
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p038`, :ref:`p043`.
+
+   .. figure:: /_static/photos/p023/p023-2026-12-03-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassula perforata P023, 3 December 2026
+
+      3 December 2026
+
+      Newly potted in B001.
 
    .. figure:: /_static/photos/p024/p024-2026-10-03-1.webp
       :loading: lazy

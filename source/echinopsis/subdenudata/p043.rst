@@ -20,7 +20,7 @@ Echinopsis subdenudata cristata P043
 Observations
 ------------
 
-* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of scoria.
+* Potted in Phoenix 1 (B001) on 3 or 4 December 2026, with a top dressing of scoria.
 
 Photos
 ------
@@ -33,6 +33,15 @@ Photos
       :alt: Echinopsis subdenudata cristata P043, 15 December 2026
 
       15 December 2026
+
+   .. figure:: /_static/photos/p023/p023-2026-12-04-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echinopsis subdenudata cristata P043, 4 December 2026
+
+      4 December 2026
+
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p038`.
 
    .. figure:: /_static/photos/p036/p036-2026-11-21-1.webp
       :loading: lazy

@@ -19,7 +19,7 @@ Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
 Observations
 ------------
 
-* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) on 3 or 4 December 2026, with a top dressing of rounded pebbles.
 * Eight offsets potted separately in December 2026. Their variegation is yellowish, while the mother plant's stripes are cream-white.
 * Slight rot on 26 December 2026.
 
@@ -55,6 +55,15 @@ Photos
       :alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038, 9 December 2026
 
       9 December 2026
+
+   .. figure:: /_static/photos/p023/p023-2026-12-04-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038, 4 December 2026
+
+      4 December 2026
+
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p043`.
 
    .. figure:: /_static/photos/p036/p036-2026-11-21-1.webp
       :loading: lazy

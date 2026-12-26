@@ -19,7 +19,7 @@ Adromischus rupicola P026
 Observations
 ------------
 
-* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) on 3 or 4 December 2026, with a top dressing of rounded pebbles.
 
 Photos
 ------
@@ -39,3 +39,12 @@ Photos
       :alt: Adromischus rupicola P026, 9 December 2026
 
       9 December 2026
+
+   .. figure:: /_static/photos/p023/p023-2026-12-04-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Adromischus rupicola P026, 4 December 2026
+
+      4 December 2026
+
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p024`, :ref:`p025`, :ref:`p027`, :ref:`p036`, :ref:`p038`, :ref:`p043`.

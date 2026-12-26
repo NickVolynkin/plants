@@ -19,7 +19,7 @@ Faucaria cf. tigrina P024
 Observations
 ------------
 
-* Potted in Phoenix 1 (B001) in late November or early December 2026, with a top dressing of rounded pebbles.
+* Potted in Phoenix 1 (B001) on 3 or 4 December 2026, with a top dressing of rounded pebbles.
 * Initially grown in a shared planter with :ref:`p029`, :ref:`p032` and other succulents, then repotted on its own.
 * In bud in early October 2026.
 * Flowered in October 2026: a single yellow flower.
@@ -42,6 +42,15 @@ Photos
       :alt: Faucaria cf. tigrina P024, 9 December 2026
 
       9 December 2026
+
+   .. figure:: /_static/photos/p023/p023-2026-12-04-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Faucaria cf. tigrina P024, 4 December 2026
+
+      4 December 2026
+
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p038`, :ref:`p043`.
 
    .. figure:: /_static/photos/p024/p024-2026-10-06-1.webp
       :loading: lazy

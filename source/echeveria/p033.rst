@@ -27,6 +27,20 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p033/p033-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria sp. P033, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p033/p033-2026-12-22-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria sp. P033, 22 December 2026
+
+      22 December 2026
+
    .. figure:: /_static/photos/p033/p033-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb

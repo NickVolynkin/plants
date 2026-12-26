@@ -20,3 +20,22 @@ Observations
 ------------
 
 * Potted in Phoenix 2 (B002) on 15 December 2026.
+
+Photos
+------
+
+.. container:: photo-grid
+
+   .. figure:: /_static/photos/p048/p048-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassula cf. mesembryanthemoides P048, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p048/p048-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassula cf. mesembryanthemoides P048, 15 December 2026
+
+      15 December 2026

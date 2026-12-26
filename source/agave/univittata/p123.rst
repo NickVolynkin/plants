@@ -27,6 +27,15 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p090/p090-2026-12-17-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave univittata 'Quadricolor' P123, 17 December 2026
+
+      17 December 2026
+
+      Bare-root plants as bought, some cleaned of nursery soil, before potting. Also shown: :ref:`p090`, :ref:`p094`, :ref:`p095`, :ref:`p122`, :ref:`p124`.
+
    .. figure:: /_static/photos/p123/p123-2026-12-16-2.webp
       :loading: lazy
       :figclass: photo-thumb

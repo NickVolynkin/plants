@@ -14,3 +14,22 @@ Crassulaceae sp. P101
 
 :Name: Crassulaceae sp.
 :Accession: 2026-A086
+
+Photos
+------
+
+.. container:: photo-grid
+
+   .. figure:: /_static/photos/p101/p101-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassulaceae sp. P101, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p101/p101-2026-12-15-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Crassulaceae sp. P101, 15 December 2026
+
+      15 December 2026

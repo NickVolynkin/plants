@@ -26,6 +26,15 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p090/p090-2026-12-17-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Aloe sp. P094, 17 December 2026
+
+      17 December 2026
+
+      Bare-root plants as bought, some cleaned of nursery soil, before potting. Also shown: :ref:`p090`, :ref:`p095`, :ref:`p122`, :ref:`p123`, :ref:`p124`.
+
    .. figure:: /_static/photos/p094/p094-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb

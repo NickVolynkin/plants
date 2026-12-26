@@ -26,6 +26,27 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p034/p034-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Sedum sp. P034, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p034/p034-2026-12-25-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Sedum sp. P034, 25 December 2026
+
+      25 December 2026
+
+   .. figure:: /_static/photos/p034/p034-2026-12-22-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Sedum sp. P034, 22 December 2026
+
+      22 December 2026
+
    .. figure:: /_static/photos/p034/p034-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb

@@ -26,6 +26,20 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p037/p037-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave isthmensis 'Striata' P037, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p037/p037-2026-12-22-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave isthmensis 'Striata' P037, 22 December 2026
+
+      22 December 2026
+
    .. figure:: /_static/photos/p037/p037-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb

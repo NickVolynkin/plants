@@ -15,10 +15,36 @@ Portulacaria afra P018
 :Name: *Portulacaria afra*
 :Accession: 2026-A016
 
+Observations
+------------
+
+* Old damage on 26 December 2026: healed scars on the stems and spots on the leaves.
+
 Photos
 ------
 
 .. container:: photo-grid
+
+   .. figure:: /_static/photos/p018/p018-2026-12-26-2.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Portulacaria afra P018, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p018/p018-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Portulacaria afra P018, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p018/p018-2026-12-09-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Portulacaria afra P018, 9 December 2026
+
+      9 December 2026
 
    .. figure:: /_static/photos/p018/p018-2026-10-08-1.webp
       :loading: lazy

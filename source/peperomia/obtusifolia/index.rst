@@ -13,14 +13,14 @@ Peperomia obtusifolia
    :gutter: 2
 
    .. grid-item-card:: Peperomia obtusifolia variegata P053
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p053/p053-2026-12-25-1-thumb.webp
       :img-alt: Peperomia obtusifolia variegata P053
       :link: p053
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Peperomia obtusifolia P054
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p054/p054-2026-12-25-1-thumb.webp
       :img-alt: Peperomia obtusifolia P054
       :link: p054
       :link-type: doc

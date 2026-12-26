@@ -26,6 +26,7 @@ Plants
    echeveria/index
    echinocereus/index
    echinopsis/index
+   epiphyllum/index
    fabaceae/index
    faucaria/index
    ferocactus/index
@@ -37,6 +38,7 @@ Plants
    hoya/index
    hypoestes/index
    kalanchoe/index
+   lithops/index
    mammillaria/index
    nephrolepis/index
    parodia/index
@@ -64,7 +66,7 @@ Plants
       :text-align: center
 
    .. grid-item-card:: Echeveria 'Black Prince' P025
-      :img-top: /_static/photos/p025/p025-2026-12-20-2-thumb.webp
+      :img-top: /_static/photos/p025/p025-2026-12-26-1-thumb.webp
       :img-alt: Echeveria 'Black Prince' P025
       :link: p025
       :link-type: ref
@@ -462,7 +464,7 @@ Genera
       :text-align: center
 
    .. grid-item-card:: Echeveria
-      :img-top: /_static/photos/p025/p025-2026-12-20-2-thumb.webp
+      :img-top: /_static/photos/p025/p025-2026-12-26-1-thumb.webp
       :img-alt: Echeveria
       :link: echeveria/index
       :link-type: doc
@@ -479,6 +481,13 @@ Genera
       :img-top: /_static/photos/p043/p043-2026-12-22-1-thumb.webp
       :img-alt: Echinopsis
       :link: echinopsis/index
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Epiphyllum
+      :img-top: /_static/photos/p158/p158-2026-12-16-1-thumb.webp
+      :img-alt: Epiphyllum
+      :link: epiphyllum/index
       :link-type: doc
       :text-align: center
 
@@ -559,6 +568,13 @@ Genera
       :link-type: doc
       :text-align: center
 
+   .. grid-item-card:: Lithops
+      :img-top: /_static/photos/p157/p157-2026-12-26-1-thumb.webp
+      :img-alt: Lithops
+      :link: lithops/index
+      :link-type: doc
+      :text-align: center
+
    .. grid-item-card:: Mammillaria
       :img-top: /_static/photos/p085/p085-2026-12-24-1-thumb.webp
       :img-alt: Mammillaria
@@ -581,7 +597,7 @@ Genera
       :text-align: center
 
    .. grid-item-card:: Peperomia
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p054/p054-2026-12-25-1-thumb.webp
       :img-alt: Peperomia
       :link: peperomia/index
       :link-type: doc

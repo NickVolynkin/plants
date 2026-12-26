@@ -26,6 +26,15 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p090/p090-2026-12-17-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave cf. guiengola 'Crème Brûlée' P124, 17 December 2026
+
+      17 December 2026
+
+      Bare-root plants as bought, some cleaned of nursery soil, before potting. Also shown: :ref:`p090`, :ref:`p094`, :ref:`p095`, :ref:`p122`, :ref:`p123`.
+
    .. figure:: /_static/photos/p124/p124-2026-12-16-1.webp
       :loading: lazy
       :figclass: photo-thumb

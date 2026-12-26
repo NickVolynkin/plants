@@ -26,6 +26,20 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p125/p125-2026-12-26-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Aloe arborescens variegata P125, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p125/p125-2026-12-21-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Aloe arborescens variegata P125, 21 December 2026
+
+      21 December 2026
+
    .. figure:: /_static/photos/p125/p125-2026-12-16-1.webp
       :loading: lazy
       :figclass: photo-thumb

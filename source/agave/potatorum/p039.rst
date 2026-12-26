@@ -39,3 +39,12 @@ Photos
       :alt: Agave potatorum var. verschaffeltii 'Medio-picta' P039, 9 December 2026
 
       9 December 2026
+
+   .. figure:: /_static/photos/p036/p036-2026-11-21-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Agave potatorum var. verschaffeltii 'Medio-picta' P039, 21 November 2026
+
+      21 November 2026
+
+      Soon after purchase. Also shown: :ref:`p036`, :ref:`p038`, :ref:`p043`, :ref:`p047`.

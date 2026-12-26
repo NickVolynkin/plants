@@ -33,3 +33,12 @@ Photos
       :alt: Echinopsis subdenudata cristata P043, 15 December 2026
 
       15 December 2026
+
+   .. figure:: /_static/photos/p036/p036-2026-11-21-1.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echinopsis subdenudata cristata P043, 21 November 2026
+
+      21 November 2026
+
+      Soon after purchase. Also shown: :ref:`p036`, :ref:`p038`, :ref:`p039`, :ref:`p047`.

@@ -12,7 +12,7 @@ Aeonium
    :gutter: 2
 
    .. grid-item-card:: Aeonium arboreum
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p075/p075-2026-12-24-1-thumb.webp
       :img-alt: Aeonium arboreum
       :link: arboreum/index
       :link-type: doc

@@ -12,7 +12,7 @@ Crassula mesembryanthemoides
    :gutter: 2
 
    .. grid-item-card:: Crassula cf. mesembryanthemoides P048
-      :img-top: /_static/photos/p048/p048-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p048/p048-2026-12-26-1-thumb.webp
       :img-alt: Crassula cf. mesembryanthemoides P048
       :link: p048
       :link-type: doc

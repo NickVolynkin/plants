@@ -35,15 +35,6 @@ Photos
 
       Bare-root plants as bought, some cleaned of nursery soil, before potting. Also shown: :ref:`p044`, :ref:`p090`, :ref:`p094`, :ref:`p095`, :ref:`p096`, :ref:`p118`, :ref:`p119`, :ref:`p121`, :ref:`p122`, :ref:`p123`, :ref:`p124`, :ref:`p125`, :ref:`p130`, :ref:`p131`, :ref:`p132`, :ref:`p133`, :ref:`p134`.
 
-   .. figure:: /_static/photos/p045/p045-2026-12-16-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Agave victoriae-reginae P045, 16 December 2026
-
-      16 December 2026
-
-      Out of the pot, with roots exposed and yellowing lower leaves.
-
 Propagated plants
 -----------------
 

@@ -18,14 +18,14 @@ Crassulaceae
    :gutter: 2
 
    .. grid-item-card:: Crassulaceae sp. P062
-      :img-top: /_static/photos/p062/p062-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p062/p062-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P062
       :link: p062
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Crassulaceae sp. P063
-      :img-top: /_static/photos/p063/p063-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p063/p063-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P063
       :link: p063
       :link-type: doc
@@ -46,21 +46,21 @@ Crassulaceae
       :text-align: center
 
    .. grid-item-card:: Crassulaceae sp. P080
-      :img-top: /_static/photos/p080/p080-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p080/p080-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P080
       :link: p080
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Crassulaceae sp. P081
-      :img-top: /_static/photos/p081/p081-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p081/p081-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P081
       :link: p081
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Crassulaceae sp. P101
-      :img-top: /_static/photos/p101/p101-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p101/p101-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P101
       :link: p101
       :link-type: doc

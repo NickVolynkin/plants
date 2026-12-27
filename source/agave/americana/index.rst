@@ -18,7 +18,7 @@ Agave americana
    :gutter: 2
 
    .. grid-item-card:: Agave americana P002
-      :img-top: /_static/photos/p002/p002-2026-04-19-1-thumb.webp
+      :img-top: /_static/photos/p002/p002-2026-12-16-1-thumb.webp
       :img-alt: Agave americana P002
       :link: p002
       :link-type: doc

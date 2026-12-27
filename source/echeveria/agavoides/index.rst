@@ -13,14 +13,14 @@ Echeveria agavoides
    :gutter: 2
 
    .. grid-item-card:: Echeveria agavoides 'Lipstick' P030
-      :img-top: /_static/photos/p030/p030-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p030/p030-2026-12-26-1-thumb.webp
       :img-alt: Echeveria agavoides 'Lipstick' P030
       :link: p030
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Echeveria cf. agavoides P031
-      :img-top: /_static/photos/p031/p031-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p031/p031-2026-12-26-1-thumb.webp
       :img-alt: Echeveria cf. agavoides P031
       :link: p031
       :link-type: doc

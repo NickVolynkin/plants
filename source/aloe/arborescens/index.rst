@@ -12,7 +12,7 @@ Aloe arborescens
    :gutter: 2
 
    .. grid-item-card:: Aloe arborescens variegata P125
-      :img-top: /_static/photos/p125/p125-2026-12-21-1-thumb.webp
+      :img-top: /_static/photos/p125/p125-2026-12-26-1-thumb.webp
       :img-alt: Aloe arborescens variegata P125
       :link: p125
       :link-type: doc

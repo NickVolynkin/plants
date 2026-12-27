@@ -20,7 +20,7 @@ Portulacaria afra
       :text-align: center
 
    .. grid-item-card:: Portulacaria afra variegata P046
-      :img-top: /_static/photos/p046/p046-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p046/p046-2026-12-26-1-thumb.webp
       :img-alt: Portulacaria afra variegata P046
       :link: p046
       :link-type: doc

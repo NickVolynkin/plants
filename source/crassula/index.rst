@@ -17,14 +17,14 @@ Crassula
    :gutter: 2
 
    .. grid-item-card:: Crassula capitella
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p161/p161-2026-12-27-2-thumb.webp
       :img-alt: Crassula capitella
       :link: capitella/index
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Crassula mesembryanthemoides
-      :img-top: /_static/photos/p048/p048-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p048/p048-2026-12-26-1-thumb.webp
       :img-alt: Crassula mesembryanthemoides
       :link: mesembryanthemoides/index
       :link-type: doc
@@ -45,7 +45,7 @@ Crassula
       :text-align: center
 
    .. grid-item-card:: Crassula perforata
-      :img-top: /_static/photos/p023/p023-2026-12-09-1-thumb.webp
+      :img-top: /_static/photos/p023/p023-2026-12-15-1-thumb.webp
       :img-alt: Crassula perforata
       :link: perforata/index
       :link-type: doc

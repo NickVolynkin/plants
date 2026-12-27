@@ -34,3 +34,10 @@
 .photo-grid figure.photo-thumb figcaption .legend {
   display: none;
 }
+
+/* Card photos (galleries, the home page) cropped to squares, so the cards in
+   a row line up whatever the photo's shape. */
+.sd-card-img-top {
+  aspect-ratio: 1;
+  object-fit: cover;
+}

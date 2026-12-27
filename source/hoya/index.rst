@@ -62,7 +62,7 @@ Hoya
       :text-align: center
 
    .. grid-item-card:: Hoya 'Elvis' P104
-      :img-top: /_static/photos/p104/p104-2026-10-21-1-thumb.webp
+      :img-top: /_static/photos/p104/p104-2026-12-16-1-thumb.webp
       :img-alt: Hoya 'Elvis' P104
       :link: p104
       :link-type: doc

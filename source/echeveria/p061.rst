@@ -5,12 +5,12 @@
 Echeveria cf. 'Pollux' P061
 ===========================
 
-.. figure:: /_static/photos/p061/p061-2026-12-15-1.webp
+.. figure:: /_static/photos/p061/p061-2026-12-26-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Echeveria cf. 'Pollux' P061, 15 December 2026
+   :alt: Echeveria cf. 'Pollux' P061, 26 December 2026
 
-   15 December 2026
+   26 December 2026
 
 :Name: *Echeveria* cf. 'Pollux'
 :Accession: 2026-A057, propagated in the collection (leaf cutting)
@@ -25,13 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p061/p061-2026-12-26-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Echeveria cf. 'Pollux' P061, 26 December 2026
-
-      26 December 2026
 
    .. figure:: /_static/photos/p061/p061-2026-12-15-1.webp
       :loading: lazy

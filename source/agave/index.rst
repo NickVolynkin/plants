@@ -53,7 +53,7 @@ Agave
       :text-align: center
 
    .. grid-item-card:: Agave isthmensis
-      :img-top: /_static/photos/p038/p038-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis
       :link: isthmensis/index
       :link-type: doc

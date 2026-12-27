@@ -5,12 +5,12 @@
 Agave americana P002
 ====================
 
-.. figure:: /_static/photos/p002/p002-2026-04-19-1.webp
+.. figure:: /_static/photos/p002/p002-2026-12-16-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Agave americana P002, 19 April 2026
+   :alt: Agave americana P002, 16 December 2026
 
-   19 April 2026. A year after potting.
+   16 December 2026
 
 :Name: *Agave americana*
 :Accession: 2024-A002
@@ -25,13 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p002/p002-2026-12-16-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Agave americana P002, 16 December 2026
-
-      16 December 2026
 
    .. figure:: /_static/photos/p002/p002-2026-09-22-1.webp
       :loading: lazy

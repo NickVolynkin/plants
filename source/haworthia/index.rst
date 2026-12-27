@@ -14,7 +14,7 @@ Haworthia
    :gutter: 2
 
    .. grid-item-card:: Haworthia cymbiformis
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p159/p159-2026-12-26-2-thumb.webp
       :img-alt: Haworthia cymbiformis
       :link: cymbiformis/index
       :link-type: doc

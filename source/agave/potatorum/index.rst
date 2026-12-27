@@ -24,7 +24,7 @@ Agave potatorum
       :text-align: center
 
    .. grid-item-card:: Agave potatorum var. verschaffeltii P079
-      :img-top: /_static/photos/p079/p079-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p079/p079-2026-12-26-1-thumb.webp
       :img-alt: Agave potatorum var. verschaffeltii P079
       :link: p079
       :link-type: doc

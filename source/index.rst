@@ -81,28 +81,28 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Echeveria sp. P027
-      :img-top: /_static/photos/p027/p027-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p027/p027-2026-12-26-1-thumb.webp
       :img-alt: Echeveria sp. P027
       :link: p027
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Agave isthmensis 'Striata' P036
-      :img-top: /_static/photos/p036/p036-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p036/p036-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis 'Striata' P036
       :link: p036
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Agave isthmensis 'Striata' P037
-      :img-top: /_static/photos/p037/p037-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p037/p037-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis 'Striata' P037
       :link: p037
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
-      :img-top: /_static/photos/p038/p038-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
       :link: p038
       :link-type: ref
@@ -144,28 +144,28 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Crassula perforata P023
-      :img-top: /_static/photos/p023/p023-2026-12-09-1-thumb.webp
+      :img-top: /_static/photos/p023/p023-2026-12-15-1-thumb.webp
       :img-alt: Crassula perforata P023
       :link: p023
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Echeveria agavoides 'Lipstick' P030
-      :img-top: /_static/photos/p030/p030-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p030/p030-2026-12-26-1-thumb.webp
       :img-alt: Echeveria agavoides 'Lipstick' P030
       :link: p030
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Echeveria cf. agavoides P031
-      :img-top: /_static/photos/p031/p031-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p031/p031-2026-12-26-1-thumb.webp
       :img-alt: Echeveria cf. agavoides P031
       :link: p031
       :link-type: ref
       :text-align: center
 
    .. grid-item-card:: Echeveria sp. P033
-      :img-top: /_static/photos/p033/p033-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p033/p033-2026-12-26-1-thumb.webp
       :img-alt: Echeveria sp. P033
       :link: p033
       :link-type: ref
@@ -228,7 +228,7 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Sedum sp. P034
-      :img-top: /_static/photos/p034/p034-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p034/p034-2026-12-26-1-thumb.webp
       :img-alt: Sedum sp. P034
       :link: p034
       :link-type: ref
@@ -256,7 +256,7 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Portulacaria afra variegata P046
-      :img-top: /_static/photos/p046/p046-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p046/p046-2026-12-26-1-thumb.webp
       :img-alt: Portulacaria afra variegata P046
       :link: p046
       :link-type: ref
@@ -291,7 +291,7 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Agave potatorum var. verschaffeltii P079
-      :img-top: /_static/photos/p079/p079-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p079/p079-2026-12-26-1-thumb.webp
       :img-alt: Agave potatorum var. verschaffeltii P079
       :link: p079
       :link-type: ref
@@ -333,7 +333,7 @@ Selected plants
       :text-align: center
 
    .. grid-item-card:: Aloe arborescens variegata P125
-      :img-top: /_static/photos/p125/p125-2026-12-21-1-thumb.webp
+      :img-top: /_static/photos/p125/p125-2026-12-26-1-thumb.webp
       :img-alt: Aloe arborescens variegata P125
       :link: p125
       :link-type: ref

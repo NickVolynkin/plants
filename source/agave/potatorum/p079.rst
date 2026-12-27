@@ -5,12 +5,12 @@
 Agave potatorum var. verschaffeltii P079
 ========================================
 
-.. figure:: /_static/photos/p079/p079-2026-12-22-1.webp
+.. figure:: /_static/photos/p079/p079-2026-12-26-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Agave potatorum var. verschaffeltii P079, 22 December 2026
+   :alt: Agave potatorum var. verschaffeltii P079, 26 December 2026
 
-   22 December 2026
+   26 December 2026
 
 :Name: *Agave potatorum* var. *verschaffeltii*
 :Accession: 2026-A070
@@ -25,13 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p079/p079-2026-12-26-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Agave potatorum var. verschaffeltii P079, 26 December 2026
-
-      26 December 2026
 
    .. figure:: /_static/photos/p079/p079-2026-12-22-1.webp
       :loading: lazy

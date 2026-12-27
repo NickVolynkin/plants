@@ -12,7 +12,7 @@ Curio
    :gutter: 2
 
    .. grid-item-card:: Curio ficoides
-      :img-top: /_static/placeholder.svg
+      :img-top: /_static/photos/p162/p162-2026-12-27-2-thumb.webp
       :img-alt: Curio ficoides
       :link: ficoides/index
       :link-type: doc

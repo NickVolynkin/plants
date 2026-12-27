@@ -18,7 +18,7 @@ Echeveria
    :gutter: 2
 
    .. grid-item-card:: Echeveria agavoides
-      :img-top: /_static/photos/p030/p030-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p030/p030-2026-12-26-1-thumb.webp
       :img-alt: Echeveria agavoides
       :link: agavoides/index
       :link-type: doc
@@ -39,14 +39,14 @@ Echeveria
       :text-align: center
 
    .. grid-item-card:: Echeveria sp. P027
-      :img-top: /_static/photos/p027/p027-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p027/p027-2026-12-26-1-thumb.webp
       :img-alt: Echeveria sp. P027
       :link: p027
       :link-type: doc
       :text-align: center
 
    .. grid-item-card:: Echeveria sp. P033
-      :img-top: /_static/photos/p033/p033-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p033/p033-2026-12-26-1-thumb.webp
       :img-alt: Echeveria sp. P033
       :link: p033
       :link-type: doc
@@ -60,7 +60,7 @@ Echeveria
       :text-align: center
 
    .. grid-item-card:: Echeveria cf. 'Pollux' P061
-      :img-top: /_static/photos/p061/p061-2026-12-15-1-thumb.webp
+      :img-top: /_static/photos/p061/p061-2026-12-26-1-thumb.webp
       :img-alt: Echeveria cf. 'Pollux' P061
       :link: p061
       :link-type: doc

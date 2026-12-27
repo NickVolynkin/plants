@@ -5,12 +5,12 @@
 Crassula perforata P023
 =======================
 
-.. figure:: /_static/photos/p023/p023-2026-12-09-1.webp
+.. figure:: /_static/photos/p023/p023-2026-12-15-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Crassula perforata P023, 9 December 2026
+   :alt: Crassula perforata P023, 15 December 2026
 
-   9 December 2026
+   15 December 2026
 
 :Name: *Crassula perforata*
 :Accession: 2026-A020
@@ -25,13 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p023/p023-2026-12-15-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Crassula perforata P023, 15 December 2026
-
-      15 December 2026
 
    .. figure:: /_static/photos/p023/p023-2026-12-09-1.webp
       :loading: lazy

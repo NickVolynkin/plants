@@ -5,12 +5,12 @@
 Echeveria cf. agavoides P031
 ============================
 
-.. figure:: /_static/photos/p031/p031-2026-12-22-1.webp
+.. figure:: /_static/photos/p031/p031-2026-12-26-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Echeveria cf. agavoides P031, 22 December 2026
+   :alt: Echeveria cf. agavoides P031, 26 December 2026
 
-   22 December 2026
+   26 December 2026
 
 :Name: *Echeveria* cf. *agavoides*
 :Accession: 2026-A028
@@ -26,13 +26,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p031/p031-2026-12-26-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Echeveria cf. agavoides P031, 26 December 2026
-
-      26 December 2026
 
    .. figure:: /_static/photos/p031/p031-2026-12-22-1.webp
       :loading: lazy

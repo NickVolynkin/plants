@@ -14,3 +14,9 @@ Peperomia obtusifolia P054
 
 :Name: *Peperomia obtusifolia*
 :Accession: 2026-A050
+:Potting mix: Phoenix 3 (B005)
+
+Observations
+------------
+
+* Potted on 24 December 2026, from water into Phoenix 3 (B005) in a plain plastic pot.

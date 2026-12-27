@@ -36,15 +36,6 @@ Photos
 
       Bare-root plants as bought, some cleaned of nursery soil, before potting. Also shown: :ref:`p044`, :ref:`p045`, :ref:`p094`, :ref:`p095`, :ref:`p096`, :ref:`p118`, :ref:`p119`, :ref:`p121`, :ref:`p122`, :ref:`p123`, :ref:`p124`, :ref:`p125`, :ref:`p130`, :ref:`p131`, :ref:`p132`, :ref:`p133`, :ref:`p134`.
 
-   .. figure:: /_static/photos/p090/p090-2026-12-16-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Agave cf. desmettiana 'Joe Hoak' P090, 16 December 2026
-
-      16 December 2026
-
-      Rot at the leaf base, with small insects, probably young soft scale.
-
    .. figure:: /_static/photos/p090/p090-2026-12-15-1.webp
       :loading: lazy
       :figclass: photo-thumb

@@ -12,7 +12,7 @@ Sedum
    :gutter: 2
 
    .. grid-item-card:: Sedum sp. P034
-      :img-top: /_static/photos/p034/p034-2026-12-22-1-thumb.webp
+      :img-top: /_static/photos/p034/p034-2026-12-26-1-thumb.webp
       :img-alt: Sedum sp. P034
       :link: p034
       :link-type: doc

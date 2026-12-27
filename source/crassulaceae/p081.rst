@@ -5,12 +5,12 @@
 Crassulaceae sp. P081
 =====================
 
-.. figure:: /_static/photos/p081/p081-2026-12-15-1.webp
+.. figure:: /_static/photos/p081/p081-2026-12-26-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Crassulaceae sp. P081, 15 December 2026
+   :alt: Crassulaceae sp. P081, 26 December 2026
 
-   15 December 2026
+   26 December 2026
 
 :Name: Crassulaceae sp.
 :Accession: 2026-A071
@@ -25,13 +25,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p081/p081-2026-12-26-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Crassulaceae sp. P081, 26 December 2026
-
-      26 December 2026
 
    .. figure:: /_static/photos/p081/p081-2026-12-15-1.webp
       :loading: lazy

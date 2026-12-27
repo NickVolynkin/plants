@@ -16,7 +16,7 @@ Aloe
    :gutter: 2
 
    .. grid-item-card:: Aloe arborescens
-      :img-top: /_static/photos/p125/p125-2026-12-21-1-thumb.webp
+      :img-top: /_static/photos/p125/p125-2026-12-26-1-thumb.webp
       :img-alt: Aloe arborescens
       :link: arborescens/index
       :link-type: doc

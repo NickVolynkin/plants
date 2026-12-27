@@ -27,6 +27,22 @@ Photos
 
 .. container:: photo-grid
 
+   .. figure:: /_static/photos/p025/p025-2026-12-26-3.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 26 December 2026
+
+      26 December 2026
+
+   .. figure:: /_static/photos/p025/p025-2026-12-26-2.webp
+      :loading: lazy
+      :figclass: photo-thumb
+      :alt: Echeveria 'Black Prince' P025, 26 December 2026
+
+      26 December 2026
+
+      With a ladybird.
+
    .. figure:: /_static/photos/p025/p025-2026-12-20-2.webp
       :loading: lazy
       :figclass: photo-thumb

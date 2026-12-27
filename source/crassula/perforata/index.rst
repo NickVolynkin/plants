@@ -14,7 +14,7 @@ Crassula perforata
    :gutter: 2
 
    .. grid-item-card:: Crassula perforata P023
-      :img-top: /_static/photos/p023/p023-2026-12-09-1-thumb.webp
+      :img-top: /_static/photos/p023/p023-2026-12-15-1-thumb.webp
       :img-alt: Crassula perforata P023
       :link: p023
       :link-type: doc

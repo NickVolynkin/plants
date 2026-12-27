@@ -5,12 +5,12 @@
 Sedum sp. P034
 ==============
 
-.. figure:: /_static/photos/p034/p034-2026-12-22-1.webp
+.. figure:: /_static/photos/p034/p034-2026-12-26-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Sedum sp. P034, 22 December 2026
+   :alt: Sedum sp. P034, 26 December 2026
 
-   22 December 2026
+   26 December 2026
 
 :Name: *Sedum* sp.
 :Accession: 2026-A031
@@ -26,13 +26,6 @@ Photos
 ------
 
 .. container:: photo-grid
-
-   .. figure:: /_static/photos/p034/p034-2026-12-26-1.webp
-      :loading: lazy
-      :figclass: photo-thumb
-      :alt: Sedum sp. P034, 26 December 2026
-
-      26 December 2026
 
    .. figure:: /_static/photos/p034/p034-2026-12-25-1.webp
       :loading: lazy

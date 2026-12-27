@@ -8,6 +8,7 @@ Gasteria
 
    armstrongii/index
    batesiana/index
+   p160
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -23,5 +24,12 @@ Gasteria
       :img-top: /_static/photos/p029/p029-2026-12-15-1-thumb.webp
       :img-alt: Gasteria batesiana
       :link: batesiana/index
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Gasteria sp. P160
+      :img-top: /_static/photos/p160/p160-2026-12-27-1-thumb.webp
+      :img-alt: Gasteria sp. P160
+      :link: p160
       :link-type: doc
       :text-align: center

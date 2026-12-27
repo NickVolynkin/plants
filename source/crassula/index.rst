@@ -6,6 +6,7 @@ Crassula
 .. toctree::
    :hidden:
 
+   capitella/index
    mesembryanthemoides/index
    ovata/index
    perfoliata/index
@@ -14,6 +15,13 @@ Crassula
 
 .. grid:: 2 3 3 4
    :gutter: 2
+
+   .. grid-item-card:: Crassula capitella
+      :img-top: /_static/placeholder.svg
+      :img-alt: Crassula capitella
+      :link: capitella/index
+      :link-type: doc
+      :text-align: center
 
    .. grid-item-card:: Crassula mesembryanthemoides
       :img-top: /_static/photos/p048/p048-2026-12-15-1-thumb.webp

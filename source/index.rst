@@ -21,6 +21,7 @@ Selected plants
    conophytum/index
    crassula/index
    crassulaceae/index
+   curio/index
    dischidia/index
    dracaena/index
    echeveria/index

@@ -5,7 +5,7 @@
 
 # -- Project information -----------------------------------------------------
 
-project = 'Home & Garden Database'
+project = "Nick's Plants"
 copyright = '2026, Nick Volynkin'
 author = 'Nick Volynkin'
 release = '0.1'
@@ -36,7 +36,7 @@ nitpicky = True
 # -- Options for HTML output -------------------------------------------------
 
 html_theme = 'furo'
-html_title = 'Home & Garden Database'
+html_title = "Nick's Plants"
 html_static_path = ['_static']
 html_css_files = ['breadcrumbs.css', 'tables.css', 'photos.css', 'brand.css']
 html_favicon = '_static/logo-dark.webp'

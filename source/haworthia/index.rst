@@ -6,11 +6,19 @@ Haworthia
 .. toctree::
    :hidden:
 
+   cymbiformis/index
    obtusa/index
    retusa/index
 
 .. grid:: 2 3 3 4
    :gutter: 2
+
+   .. grid-item-card:: Haworthia cymbiformis
+      :img-top: /_static/placeholder.svg
+      :img-alt: Haworthia cymbiformis
+      :link: cymbiformis/index
+      :link-type: doc
+      :text-align: center
 
    .. grid-item-card:: Haworthia obtusa
       :img-top: /_static/photos/p099/p099-2026-12-21-1-thumb.webp

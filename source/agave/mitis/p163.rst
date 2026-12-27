@@ -2,17 +2,17 @@
 
 .. _p163:
 
-Agave cf. americana 'Marginata' P163
-====================================
+Agave mitis 'Multicolor' P163
+=============================
 
 .. figure:: /_static/photos/p163/p163-2026-12-27-1.webp
    :width: 400px
    :loading: lazy
-   :alt: Agave cf. americana 'Marginata' P163, 27 December 2026
+   :alt: Agave mitis 'Multicolor' P163, 27 December 2026
 
    27 December 2026
 
-:Name: *Agave* cf. *americana* 'Marginata'
+:Name: *Agave mitis* 'Multicolor'
 :Accession: 2026-A119
 
 Observations

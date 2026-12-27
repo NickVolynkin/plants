@@ -9,6 +9,7 @@ Agave mitis
    p091
    p092
    p093
+   p163
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -31,5 +32,12 @@ Agave mitis
       :img-top: /_static/photos/p093/p093-2026-12-21-1-thumb.webp
       :img-alt: Agave mitis 'Nova' P093
       :link: p093
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Agave mitis 'Multicolor' P163
+      :img-top: /_static/photos/p163/p163-2026-12-27-1-thumb.webp
+      :img-alt: Agave mitis 'Multicolor' P163
+      :link: p163
       :link-type: doc
       :text-align: center

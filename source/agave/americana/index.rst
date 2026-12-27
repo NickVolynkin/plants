@@ -13,7 +13,6 @@ Agave americana
    p007
    p076
    p077
-   p163
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -64,12 +63,5 @@ Agave americana
       :img-top: /_static/photos/p077/p077-2026-12-15-1-thumb.webp
       :img-alt: Agave americana 'Marginata' P077
       :link: p077
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Agave cf. americana 'Marginata' P163
-      :img-top: /_static/photos/p163/p163-2026-12-27-1-thumb.webp
-      :img-alt: Agave cf. americana 'Marginata' P163
-      :link: p163
       :link-type: doc
       :text-align: center

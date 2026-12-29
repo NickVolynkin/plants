@@ -8,7 +8,6 @@ Aloe
 
    arborescens/index
    maculata/index
-   nobilis/index
    rauhii/index
    p094
 
@@ -26,13 +25,6 @@ Aloe
       :img-top: /_static/photos/p017/p017-2026-12-09-1-thumb.webp
       :img-alt: Aloe maculata
       :link: maculata/index
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Aloe nobilis
-      :img-top: /_static/photos/p095/p095-2026-12-24-1-thumb.webp
-      :img-alt: Aloe nobilis
-      :link: nobilis/index
       :link-type: doc
       :text-align: center
 

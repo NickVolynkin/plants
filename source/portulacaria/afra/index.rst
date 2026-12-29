@@ -7,7 +7,6 @@ Portulacaria afra
    :hidden:
 
    p018
-   p046
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -16,12 +15,5 @@ Portulacaria afra
       :img-top: /_static/photos/p018/p018-2026-10-08-1-thumb.webp
       :img-alt: Portulacaria afra P018
       :link: p018
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Portulacaria afra variegata P046
-      :img-top: /_static/photos/p046/p046-2026-12-26-1-thumb.webp
-      :img-alt: Portulacaria afra variegata P046
-      :link: p046
       :link-type: doc
       :text-align: center

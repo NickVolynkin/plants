@@ -14,7 +14,7 @@ Agave isthmensis 'Ohi Raijin Shiro Nakafu' P141
 
 :Name: *Agave isthmensis* 'Ohi Raijin Shiro Nakafu'
 :Accession: 2026-A109, propagated in the collection (offset)
-:Parent: :ref:`p038`
+:Parent: P038
 :Potting mix: Spark 3 (B004)
 
 Observations

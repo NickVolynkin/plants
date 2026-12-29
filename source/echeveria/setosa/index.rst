@@ -6,18 +6,10 @@ Echeveria setosa
 .. toctree::
    :hidden:
 
-   p066
    p067
 
 .. grid:: 2 3 3 4
    :gutter: 2
-
-   .. grid-item-card:: Echeveria cf. setosa P066
-      :img-top: /_static/photos/p066/p066-2026-12-15-1-thumb.webp
-      :img-alt: Echeveria cf. setosa P066
-      :link: p066
-      :link-type: doc
-      :text-align: center
 
    .. grid-item-card:: Echeveria cf. setosa P067
       :img-top: /_static/photos/p067/p067-2026-12-15-1-thumb.webp

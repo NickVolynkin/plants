@@ -8,8 +8,6 @@ Agave
 
    americana/index
    attenuata/index
-   desmettiana/index
-   guiengola/index
    isthmensis/index
    macroacantha/index
    marmorata/index
@@ -38,22 +36,8 @@ Agave
       :link-type: doc
       :text-align: center
 
-   .. grid-item-card:: Agave desmettiana
-      :img-top: /_static/photos/p090/p090-2026-12-21-1-thumb.webp
-      :img-alt: Agave desmettiana
-      :link: desmettiana/index
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Agave guiengola
-      :img-top: /_static/photos/p124/p124-2026-12-21-1-thumb.webp
-      :img-alt: Agave guiengola
-      :link: guiengola/index
-      :link-type: doc
-      :text-align: center
-
    .. grid-item-card:: Agave isthmensis
-      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
+      :img-top: /_static/photos/p036/p036-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis
       :link: isthmensis/index
       :link-type: doc
@@ -74,7 +58,7 @@ Agave
       :text-align: center
 
    .. grid-item-card:: Agave mitis
-      :img-top: /_static/photos/p091/p091-2026-12-21-1-thumb.webp
+      :img-top: /_static/photos/p092/p092-2026-12-21-1-thumb.webp
       :img-alt: Agave mitis
       :link: mitis/index
       :link-type: doc

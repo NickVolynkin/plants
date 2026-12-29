@@ -8,7 +8,6 @@ Gasteria
 
    armstrongii/index
    batesiana/index
-   carinata/index
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -24,12 +23,5 @@ Gasteria
       :img-top: /_static/photos/p029/p029-2026-12-15-1-thumb.webp
       :img-alt: Gasteria batesiana
       :link: batesiana/index
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Gasteria carinata
-      :img-top: /_static/photos/p160/p160-2026-12-27-1-thumb.webp
-      :img-alt: Gasteria carinata
-      :link: carinata/index
       :link-type: doc
       :text-align: center

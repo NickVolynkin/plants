@@ -14,7 +14,7 @@ Echeveria cf. setosa P067
 
 :Name: *Echeveria* cf. *setosa*
 :Accession: 2026-A069, propagated in the collection (stem cutting)
-:Parent: :ref:`p066`
+:Parent: P066
 
 Observations
 ------------

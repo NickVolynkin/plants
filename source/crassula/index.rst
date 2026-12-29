@@ -6,9 +6,7 @@ Crassula
 .. toctree::
    :hidden:
 
-   capitella/index
    mesembryanthemoides/index
-   muscosa/index
    ovata/index
    perfoliata/index
    perforata/index
@@ -17,24 +15,10 @@ Crassula
 .. grid:: 2 3 3 4
    :gutter: 2
 
-   .. grid-item-card:: Crassula capitella
-      :img-top: /_static/photos/p161/p161-2026-12-27-2-thumb.webp
-      :img-alt: Crassula capitella
-      :link: capitella/index
-      :link-type: doc
-      :text-align: center
-
    .. grid-item-card:: Crassula mesembryanthemoides
       :img-top: /_static/photos/p048/p048-2026-12-26-1-thumb.webp
       :img-alt: Crassula mesembryanthemoides
       :link: mesembryanthemoides/index
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Crassula muscosa
-      :img-top: /_static/photos/p173/p173-2026-12-29-1-thumb.webp
-      :img-alt: Crassula muscosa
-      :link: muscosa/index
       :link-type: doc
       :text-align: center
 

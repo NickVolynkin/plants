@@ -8,7 +8,6 @@ Agave isthmensis
 
    p036
    p037
-   p038
    p135
    p136
    p137
@@ -32,13 +31,6 @@ Agave isthmensis
       :img-top: /_static/photos/p037/p037-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis 'Striata' P037
       :link: p037
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
-      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
-      :img-alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
-      :link: p038
       :link-type: doc
       :text-align: center
 

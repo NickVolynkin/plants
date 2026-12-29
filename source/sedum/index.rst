@@ -6,18 +6,10 @@ Sedum
 .. toctree::
    :hidden:
 
-   burrito/index
    p034
 
 .. grid:: 2 3 3 4
    :gutter: 2
-
-   .. grid-item-card:: Sedum burrito
-      :img-top: /_static/photos/p177/p177-2026-12-29-1-thumb.webp
-      :img-alt: Sedum burrito
-      :link: burrito/index
-      :link-type: doc
-      :text-align: center
 
    .. grid-item-card:: Sedum sp. P034
       :img-top: /_static/photos/p034/p034-2026-12-26-1-thumb.webp

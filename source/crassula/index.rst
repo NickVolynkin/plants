@@ -10,7 +10,7 @@ Crassula
    ovata/index
    perfoliata/index
    perforata/index
-   p032
+   swaziensis/index
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -43,9 +43,9 @@ Crassula
       :link-type: doc
       :text-align: center
 
-   .. grid-item-card:: Crassula sp. variegata P032
+   .. grid-item-card:: Crassula swaziensis
       :img-top: /_static/photos/p032/p032-2026-12-22-1-thumb.webp
-      :img-alt: Crassula sp. variegata P032
-      :link: p032
+      :img-alt: Crassula swaziensis
+      :link: swaziensis/index
       :link-type: doc
       :text-align: center

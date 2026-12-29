@@ -8,10 +8,10 @@ Agave
 
    americana/index
    attenuata/index
+   desmettiana/index
    isthmensis/index
    macroacantha/index
    marmorata/index
-   mitis/index
    nigra/index
    potatorum/index
    titanota/index
@@ -36,8 +36,15 @@ Agave
       :link-type: doc
       :text-align: center
 
+   .. grid-item-card:: Agave desmettiana
+      :img-top: /_static/photos/p090/p090-2026-12-21-1-thumb.webp
+      :img-alt: Agave desmettiana
+      :link: desmettiana/index
+      :link-type: doc
+      :text-align: center
+
    .. grid-item-card:: Agave isthmensis
-      :img-top: /_static/photos/p036/p036-2026-12-26-1-thumb.webp
+      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis
       :link: isthmensis/index
       :link-type: doc
@@ -54,13 +61,6 @@ Agave
       :img-top: /_static/photos/p040/p040-2026-12-15-1-thumb.webp
       :img-alt: Agave marmorata
       :link: marmorata/index
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Agave mitis
-      :img-top: /_static/photos/p092/p092-2026-12-21-1-thumb.webp
-      :img-alt: Agave mitis
-      :link: mitis/index
       :link-type: doc
       :text-align: center
 

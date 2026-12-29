@@ -12,6 +12,7 @@ Echeveria
    p027
    p033
    p035
+   p061
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -55,5 +56,12 @@ Echeveria
       :img-top: /_static/photos/p035/p035-2026-12-22-1-thumb.webp
       :img-alt: Echeveria sp. P035
       :link: p035
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria cf. 'Pollux' P061
+      :img-top: /_static/photos/p061/p061-2026-12-26-1-thumb.webp
+      :img-alt: Echeveria cf. 'Pollux' P061
+      :link: p061
       :link-type: doc
       :text-align: center

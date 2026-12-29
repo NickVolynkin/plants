@@ -40,7 +40,7 @@ Photos
 
       4 December 2026
 
-      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p043`.
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p038`, :ref:`p043`.
 
    .. figure:: /_static/photos/p023/p023-2026-12-03-1.webp
       :loading: lazy
@@ -58,4 +58,4 @@ Photos
 
       3 October 2026
 
-      :ref:`p024` in flower in the shared planter, with :ref:`p028`, :ref:`p029`, :ref:`p023` and the mother plant of P061.
+      :ref:`p024` in flower in the shared planter, with :ref:`p028`, :ref:`p029`, :ref:`p023` and the mother plant of :ref:`p061`.

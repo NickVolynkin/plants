@@ -7,9 +7,11 @@ Selected plants
    :hidden:
 
    acanthocereus/index
+   adenium/index
    adromischus/index
    aeonium/index
    agave/index
+   alocasia/index
    aloe/index
    anacampseros/index
    avonia/index
@@ -26,6 +28,7 @@ Selected plants
    gonialoe/index
    graptopetalum/index
    haworthiopsis/index
+   hoya/index
    hypoestes/index
    lithops/index
    mammillaria/index
@@ -82,6 +85,13 @@ Selected plants
       :img-top: /_static/photos/p037/p037-2026-12-26-1-thumb.webp
       :img-alt: Agave isthmensis 'Striata' P037
       :link: p037
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
+      :img-top: /_static/photos/p038/p038-2026-12-26-1-thumb.webp
+      :img-alt: Agave isthmensis 'Ohi Raijin Shiro Nakafu' P038
+      :link: p038
       :link-type: ref
       :text-align: center
 
@@ -267,6 +277,13 @@ Selected plants
       :link-type: ref
       :text-align: center
 
+   .. grid-item-card:: Hoya australis 'Lisa' P084
+      :img-top: /_static/photos/p084/p084-2026-12-15-1-thumb.webp
+      :img-alt: Hoya australis 'Lisa' P084
+      :link: p084
+      :link-type: ref
+      :text-align: center
+
    .. grid-item-card:: Mammillaria matudae P085
       :img-top: /_static/photos/p085/p085-2026-12-24-1-thumb.webp
       :img-alt: Mammillaria matudae P085
@@ -278,6 +295,13 @@ Selected plants
       :img-top: /_static/photos/p089/p089-2026-12-24-1-thumb.webp
       :img-alt: Ferocactus histrix P089
       :link: p089
+      :link-type: ref
+      :text-align: center
+
+   .. grid-item-card:: Agave cf. desmettiana 'Joe Hoak' P090
+      :img-top: /_static/photos/p090/p090-2026-12-21-1-thumb.webp
+      :img-alt: Agave cf. desmettiana 'Joe Hoak' P090
+      :link: p090
       :link-type: ref
       :text-align: center
 

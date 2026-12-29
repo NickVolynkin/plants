@@ -41,7 +41,7 @@ Photos
 
       4 December 2026
 
-      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`.
+      The plants potted in B001, the day after the batch was made. Also shown: :ref:`p023`, :ref:`p024`, :ref:`p025`, :ref:`p026`, :ref:`p027`, :ref:`p036`, :ref:`p038`.
 
    .. figure:: /_static/photos/p036/p036-2026-11-21-1.webp
       :loading: lazy
@@ -50,4 +50,4 @@ Photos
 
       21 November 2026
 
-      Soon after purchase. Also shown: :ref:`p036`, :ref:`p039`, :ref:`p047`.
+      Soon after purchase. Also shown: :ref:`p036`, :ref:`p038`, :ref:`p039`, :ref:`p047`.

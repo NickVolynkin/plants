@@ -12,7 +12,7 @@ Peperomia
    :gutter: 2
 
    .. grid-item-card:: Peperomia obtusifolia
-      :img-top: /_static/photos/p053/p053-2026-12-25-1-thumb.webp
+      :img-top: /_static/photos/p054/p054-2026-12-25-1-thumb.webp
       :img-alt: Peperomia obtusifolia
       :link: obtusifolia/index
       :link-type: doc

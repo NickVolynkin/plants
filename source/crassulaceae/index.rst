@@ -6,30 +6,16 @@ Crassulaceae
 .. toctree::
    :hidden:
 
-   p062
-   p063
    p064
    p065
    p080
    p081
    p101
+   p165
+   p175
 
 .. grid:: 2 3 3 4
    :gutter: 2
-
-   .. grid-item-card:: Crassulaceae sp. P062
-      :img-top: /_static/photos/p062/p062-2026-12-26-1-thumb.webp
-      :img-alt: Crassulaceae sp. P062
-      :link: p062
-      :link-type: doc
-      :text-align: center
-
-   .. grid-item-card:: Crassulaceae sp. P063
-      :img-top: /_static/photos/p063/p063-2026-12-26-1-thumb.webp
-      :img-alt: Crassulaceae sp. P063
-      :link: p063
-      :link-type: doc
-      :text-align: center
 
    .. grid-item-card:: Crassulaceae sp. P064
       :img-top: /_static/photos/p064/p064-2026-12-15-1-thumb.webp
@@ -63,5 +49,19 @@ Crassulaceae
       :img-top: /_static/photos/p101/p101-2026-12-26-1-thumb.webp
       :img-alt: Crassulaceae sp. P101
       :link: p101
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Crassulaceae sp. P165
+      :img-top: /_static/photos/p165/p165-2026-12-29-1-thumb.webp
+      :img-alt: Crassulaceae sp. P165
+      :link: p165
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Crassulaceae sp. P175
+      :img-top: /_static/photos/p175/p175-2026-12-29-1-thumb.webp
+      :img-alt: Crassulaceae sp. P175
+      :link: p175
       :link-type: doc
       :text-align: center

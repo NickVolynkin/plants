@@ -6,10 +6,18 @@ Peperomia
 .. toctree::
    :hidden:
 
+   ferreyrae/index
    obtusifolia/index
 
 .. grid:: 2 3 3 4
    :gutter: 2
+
+   .. grid-item-card:: Peperomia ferreyrae
+      :img-top: /_static/photos/p174/p174-2026-12-29-1-thumb.webp
+      :img-alt: Peperomia ferreyrae
+      :link: ferreyrae/index
+      :link-type: doc
+      :text-align: center
 
    .. grid-item-card:: Peperomia obtusifolia
       :img-top: /_static/photos/p054/p054-2026-12-25-1-thumb.webp

@@ -9,6 +9,7 @@ Haworthia
    cymbiformis/index
    obtusa/index
    retusa/index
+   p178
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -31,5 +32,12 @@ Haworthia
       :img-top: /_static/photos/p068/p068-2026-12-15-1-thumb.webp
       :img-alt: Haworthia retusa
       :link: retusa/index
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Haworthia sp. P178
+      :img-top: /_static/photos/p178/p178-2026-12-29-1-thumb.webp
+      :img-alt: Haworthia sp. P178
+      :link: p178
       :link-type: doc
       :text-align: center

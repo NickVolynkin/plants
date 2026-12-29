@@ -19,6 +19,7 @@ Selected plants
    carica/index
    chlorophytum/index
    conophytum/index
+   cotyledon/index
    crassula/index
    crassulaceae/index
    curio/index
@@ -34,6 +35,7 @@ Selected plants
    gasteria/index
    gonialoe/index
    graptopetalum/index
+   graptoveria/index
    haworthia/index
    haworthiopsis/index
    hoya/index

@@ -7,6 +7,8 @@ Graptopetalum
    :hidden:
 
    paraguayense/index
+   p062
+   p063
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -15,5 +17,19 @@ Graptopetalum
       :img-top: /_static/photos/p055/p055-2026-12-22-1-thumb.webp
       :img-alt: Graptopetalum paraguayense
       :link: paraguayense/index
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Graptopetalum sp. P062
+      :img-top: /_static/photos/p062/p062-2026-12-26-1-thumb.webp
+      :img-alt: Graptopetalum sp. P062
+      :link: p062
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Graptopetalum sp. P063
+      :img-top: /_static/photos/p063/p063-2026-12-26-1-thumb.webp
+      :img-alt: Graptopetalum sp. P063
+      :link: p063
       :link-type: doc
       :text-align: center

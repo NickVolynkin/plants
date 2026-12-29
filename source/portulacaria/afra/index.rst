@@ -13,7 +13,7 @@ Portulacaria afra
    :gutter: 2
 
    .. grid-item-card:: Portulacaria afra P018
-      :img-top: /_static/photos/p018/p018-2026-12-09-1-thumb.webp
+      :img-top: /_static/photos/p018/p018-2026-10-08-1-thumb.webp
       :img-alt: Portulacaria afra P018
       :link: p018
       :link-type: doc

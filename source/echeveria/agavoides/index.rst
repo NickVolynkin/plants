@@ -8,6 +8,7 @@ Echeveria agavoides
 
    p030
    p031
+   p172
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -23,5 +24,12 @@ Echeveria agavoides
       :img-top: /_static/photos/p031/p031-2026-12-26-1-thumb.webp
       :img-alt: Echeveria cf. agavoides P031
       :link: p031
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria agavoides P172
+      :img-top: /_static/photos/p172/p172-2026-12-29-1-thumb.webp
+      :img-alt: Echeveria agavoides P172
+      :link: p172
       :link-type: doc
       :text-align: center

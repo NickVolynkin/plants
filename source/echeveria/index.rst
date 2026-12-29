@@ -7,12 +7,16 @@ Echeveria
    :hidden:
 
    agavoides/index
+   purpusorum/index
    setosa/index
    p025
    p027
    p033
    p035
    p061
+   p168
+   p169
+   p171
 
 .. grid:: 2 3 3 4
    :gutter: 2
@@ -21,6 +25,13 @@ Echeveria
       :img-top: /_static/photos/p030/p030-2026-12-26-1-thumb.webp
       :img-alt: Echeveria agavoides
       :link: agavoides/index
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria purpusorum
+      :img-top: /_static/photos/p166/p166-2026-12-29-1-thumb.webp
+      :img-alt: Echeveria purpusorum
+      :link: purpusorum/index
       :link-type: doc
       :text-align: center
 
@@ -63,5 +74,26 @@ Echeveria
       :img-top: /_static/photos/p061/p061-2026-12-26-1-thumb.webp
       :img-alt: Echeveria cf. 'Pollux' P061
       :link: p061
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P168
+      :img-top: /_static/photos/p168/p168-2026-12-29-1-thumb.webp
+      :img-alt: Echeveria sp. P168
+      :link: p168
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P169
+      :img-top: /_static/photos/p169/p169-2026-12-29-1-thumb.webp
+      :img-alt: Echeveria sp. P169
+      :link: p169
+      :link-type: doc
+      :text-align: center
+
+   .. grid-item-card:: Echeveria sp. P171
+      :img-top: /_static/photos/p171/p171-2026-12-29-1-thumb.webp
+      :img-alt: Echeveria sp. P171
+      :link: p171
       :link-type: doc
       :text-align: center

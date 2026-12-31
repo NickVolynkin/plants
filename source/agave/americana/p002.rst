@@ -14,6 +14,7 @@ Agave americana P002
 
 :Name: *Agave americana*
 :Accession: 2024-A002
+:Potting mix: Succulent Mix
 
 Observations
 ------------

@@ -36,7 +36,6 @@ Selected plants
    parodia/index
    peperomia/index
    phoenix/index
-   portulacaria/index
    schlumbergera/index
    sedum/index
    selaginella/index

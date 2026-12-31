@@ -15,6 +15,7 @@ Agave americana P007
 :Name: *Agave americana*
 :Accession: 2026-A005, propagated in the collection
 :Parent: :ref:`p002`
+:Potting mix: Succulent Mix
 
 Photos
 ------

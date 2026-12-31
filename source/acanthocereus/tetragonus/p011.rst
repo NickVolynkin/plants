@@ -14,3 +14,4 @@ Acanthocereus tetragonus 'Fairy Castle' P011
 
 :Name: *Acanthocereus tetragonus* 'Fairy Castle'
 :Accession: 2026-A009
+:Potting mix: Floragard Kakteenerde

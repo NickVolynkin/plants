@@ -14,3 +14,4 @@ Dracaena fragrans P014
 
 :Name: *Dracaena fragrans*
 :Accession: 2026-A012
+:Potting mix: Generic potting soil

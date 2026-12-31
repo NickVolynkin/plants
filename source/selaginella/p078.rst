@@ -14,6 +14,7 @@ Selaginella sp. P078
 
 :Name: *Selaginella* sp.
 :Accession: 2026-A068
+:Potting mix: Generic potting soil
 
 Observations
 ------------

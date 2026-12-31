@@ -14,3 +14,4 @@ Dracaena reflexa var. angustifolia P013
 
 :Name: *Dracaena reflexa* var. *angustifolia*
 :Accession: 2026-A011
+:Potting mix: Generic potting soil

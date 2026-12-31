@@ -14,3 +14,4 @@ Nephrolepis exaltata P001
 
 :Name: *Nephrolepis exaltata*
 :Accession: 2024-A001
+:Potting mix: Generic potting soil

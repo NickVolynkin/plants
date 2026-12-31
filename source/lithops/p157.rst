@@ -14,8 +14,9 @@ Lithops sp. P157
 
 :Name: *Lithops* sp.
 :Accession: 2026-A116
+:Potting mix: Hephaestus 3R (B006)
 
 Observations
 ------------
 
-* Repotted shortly before 26 December 2026; potting mix not recorded.
+* Repotted into Hephaestus 3R (B006) on 26 December 2026.

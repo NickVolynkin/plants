@@ -14,3 +14,4 @@ Agave americana 'Marginata' P003
 
 :Name: *Agave americana* 'Marginata'
 :Accession: 2025-A003
+:Potting mix: Succulent Mix

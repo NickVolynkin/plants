@@ -14,3 +14,4 @@ Echinopsis cf. calochlora P009
 
 :Name: *Echinopsis* cf. *calochlora*
 :Accession: 2026-A007
+:Potting mix: Floragard Kakteenerde

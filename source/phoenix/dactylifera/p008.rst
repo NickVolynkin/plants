@@ -14,6 +14,7 @@ Phoenix dactylifera P008
 
 :Name: *Phoenix dactylifera*
 :Accession: 2026-A006
+:Potting mix: Generic potting soil
 
 Photos
 ------

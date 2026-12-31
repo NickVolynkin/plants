@@ -14,3 +14,4 @@ Spathiphyllum sp. P012
 
 :Name: *Spathiphyllum* sp.
 :Accession: 2026-A010
+:Potting mix: Generic potting soil
